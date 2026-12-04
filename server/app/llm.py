@@ -1,8 +1,9 @@
 import json
 import logging
 import re
+import time
 
-from openai import OpenAI
+from openai import OpenAI, RateLimitError
 from pydantic import BaseModel
 
 from .config import settings
@@ -17,16 +18,32 @@ class LLMError(Exception):
     """Raised with a message that is safe to show to the user."""
 
 
-def embed(texts: list[str]) -> list[list[float]]:
+def embed(texts: list[str], patient: bool = False) -> list[list[float]]:
+    """Embed texts. With patient=True (used by the seed script) wait out free-tier rate limits."""
     out: list[list[float]] = []
     for i in range(0, len(texts), 32):
         batch = texts[i:i + 32]
-        try:
-            res = _embed.embeddings.create(model=settings.embed_model, input=batch, dimensions=settings.embed_dim)
-        except Exception as e:  # noqa: BLE001
-            log.exception("embedding failed")
-            raise LLMError("The AI provider couldn't embed that text. Try again in a moment.") from e
-        out.extend(d.embedding for d in sorted(res.data, key=lambda d: d.index))
+        attempts = 6 if patient else 1
+        for attempt in range(attempts):
+            try:
+                res = _embed.embeddings.create(model=settings.embed_model, input=batch, dimensions=settings.embed_dim)
+                break
+            except RateLimitError as e:
+                if not patient or attempt == attempts - 1:
+                    raise LLMError("The AI provider's free-tier rate limit was reached. Wait a minute and try again.") from e
+                m = re.search(r"retry in ([\d.]+)s", str(e))
+                wait = float(m.group(1)) + 3 if m else 30
+                print(f"  rate limit reached, waiting {wait:.0f}s…")
+                time.sleep(wait)
+            except Exception as e:  # noqa: BLE001
+                log.exception("embedding failed")
+                raise LLMError("The AI provider couldn't embed that text. Try again in a moment.") from e
+        # Some providers (Gemini's OpenAI-compatible API) leave `index` empty, so fall back to response order.
+        ordered = sorted(enumerate(res.data), key=lambda p: p[1].index if p[1].index is not None else p[0])
+        vecs = [d.embedding for _, d in ordered]
+        if len(vecs) != len(batch):
+            raise LLMError("The AI provider returned the wrong number of embeddings. Try again.")
+        out.extend(vecs)
     return out
 
 
