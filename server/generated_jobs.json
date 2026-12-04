@@ -1,0 +1,2177 @@
+[
+ {
+  "title": "Senior Go Engineer",
+  "company": "CloudScale Systems",
+  "location": "Remote (Global)",
+  "mode": "remote",
+  "salary": "$140,000 - $170,000",
+  "skills": [
+   "Go",
+   "Kubernetes",
+   "gRPC",
+   "Docker",
+   "PostgreSQL",
+   "Terraform",
+   "Redis"
+  ],
+  "description": "Join our distributed infrastructure team to build high-throughput microservices that power our global data pipelines. You will design fault-tolerant systems, optimize database queries, and mentor junior engineers. Our team values clean code, robust automated testing, and collaborative problem-solving. We operate in a fast-paced environment where your architectural decisions directly impact millions of daily active users across multiple continents.",
+  "apply_url": "#"
+ },
+ {
+  "title": "Python Backend Developer",
+  "company": "DataPulse Analytics",
+  "location": "Toronto",
+  "mode": "hybrid",
+  "salary": "$110,000 - $135,000 CAD",
+  "skills": [
+   "Python",
+   "Django",
+   "Celery",
+   "PostgreSQL",
+   "AWS",
+   "Docker",
+   "Redis"
+  ],
+  "description": "We are seeking a Python developer to build scalable APIs and background worker systems for our enterprise analytics platform. You will collaborate with frontend engineers and data scientists to deliver secure, performant features. Our engineering culture emphasizes continuous learning, code reviews, and agile delivery. You will take ownership of features from conception to production deployment while adhering to best practices in software craftsmanship.",
+  "apply_url": "#"
+ },
+ {
+  "title": "Staff Java Engineer",
+  "company": "FinCore Solutions",
+  "location": "London",
+  "mode": "onsite",
+  "salary": "\u00a395,000 - \u00a3120,000",
+  "skills": [
+   "Java",
+   "Spring Boot",
+   "Kafka",
+   "Oracle",
+   "Kubernetes",
+   "Maven",
+   "JUnit"
+  ],
+  "description": "Lead the modernization of our core banking transaction processing engine using enterprise Java technologies. You will architect low-latency event-driven systems that handle massive daily financial volumes with strict security and compliance standards. We value technical leadership, rigorous system design, and deep understanding of distributed transactions. You will work closely with product managers and security teams to deliver mission-critical software solutions.",
+  "apply_url": "#"
+ },
+ {
+  "title": "Junior Go Developer",
+  "company": "EdgeNet Technologies",
+  "location": "Remote (India)",
+  "mode": "remote",
+  "salary": "\u20b98,00,000 - \u20b912,00,000",
+  "skills": [
+   "Go",
+   "REST APIs",
+   "Git",
+   "Docker",
+   "SQL",
+   "Linux",
+   "Postman"
+  ],
+  "description": "Start your backend engineering career by building efficient microservices and APIs with Go. You will write clean code, participate in code reviews, and assist in troubleshooting production issues under the guidance of senior mentors. Our team values curiosity, dedication, and a strong foundation in computer science principles. You will have ample opportunities to learn modern cloud-native deployment practices and grow your technical skillset rapidly.",
+  "apply_url": "#"
+ },
+ {
+  "title": "Principal Python Architect",
+  "company": "NeuralMetrics",
+  "location": "New York",
+  "mode": "hybrid",
+  "salary": "$190,000 - $220,000",
+  "skills": [
+   "Python",
+   "FastAPI",
+   "Asyncio",
+   "MongoDB",
+   "AWS",
+   "Docker",
+   "GraphQL"
+  ],
+  "description": "Shape the future of our AI-driven data ingestion pipelines as our Principal Python Architect. You will define the technical roadmap, select core technologies, and establish architectural standards across all engineering squads. We value pragmatic innovation, scalable design patterns, and cross-team mentorship. You will collaborate directly with executive leadership to align our engineering strategy with ambitious business growth objectives in a dynamic market.",
+  "apply_url": "#"
+ },
+ {
+  "title": "Mid-Level Java Engineer",
+  "company": "LogiChain Global",
+  "location": "Bengaluru",
+  "mode": "onsite",
+  "salary": "\u20b918,00,000 - \u20b925,00,000",
+  "skills": [
+   "Java",
+   "Spring Boot",
+   "MySQL",
+   "Hibernate",
+   "AWS",
+   "Docker",
+   "REST"
+  ],
+  "description": "Build robust supply chain management APIs and backend services using modern Java frameworks. You will integrate third-party logistics platforms, optimize database performance, and write comprehensive unit tests. Our engineering team values strong collaboration, open communication, and taking initiative on technical improvements. You will work in an agile environment where your contributions are recognized and rewarded with rapid career progression opportunities.",
+  "apply_url": "#"
+ },
+ {
+  "title": "Senior Python Engineer",
+  "company": "StreamWave Media",
+  "location": "Toronto",
+  "mode": "remote",
+  "salary": "$130,000 - $155,000 CAD",
+  "skills": [
+   "Python",
+   "Flask",
+   "PostgreSQL",
+   "Redis",
+   "Docker",
+   "AWS",
+   "Celery"
+  ],
+  "description": "Design and scale video ingestion and metadata processing pipelines that serve millions of streaming media consumers. You will focus on high-concurrency API design, caching strategies, and reducing system latency. Our culture encourages autonomy, experimentation, and peer-to-peer knowledge sharing. You will collaborate with product and infrastructure teams to ensure our backend systems remain resilient, observable, and cost-effective.",
+  "apply_url": "#"
+ },
+ {
+  "title": "Backend Tech Lead (Go/Java)",
+  "company": "CyberShield Systems",
+  "location": "London",
+  "mode": "hybrid",
+  "salary": "\u00a385,000 - \u00a3105,000",
+  "skills": [
+   "Go",
+   "Java",
+   "Microservices",
+   "Docker",
+   "Kubernetes",
+   "gRPC",
+   "Prometheus"
+  ],
+  "description": "Lead a multidisciplinary squad building threat detection and security automation microservices. You will split your time between hands-on coding in Go and Java, technical design, and coaching team members. We value high engineering standards, security-first mindsets, and transparent collaboration. You will play a pivotal role in driving architectural evolution and maintaining operational excellence across our cloud environments.",
+  "apply_url": "#"
+ },
+ {
+  "title": "Senior Frontend Engineer",
+  "company": "VeloceTech",
+  "location": "London",
+  "mode": "hybrid",
+  "salary": "\u00a385,000 - \u00a3100,000",
+  "skills": [
+   "React",
+   "TypeScript",
+   "Next.js",
+   "GraphQL",
+   "Tailwind CSS",
+   "Jest",
+   "Webpack"
+  ],
+  "description": "Join our core product team to build high-performance web applications that serve millions of active users daily. You will architect scalable component libraries, optimize rendering pipelines, and mentor junior developers. Our engineering culture values rigorous code reviews, automated testing, continuous integration, and open communication. We believe in autonomous ownership and empowering engineers to drive technical decisions that directly impact business growth.",
+  "apply_url": "#"
+ },
+ {
+  "title": "Junior React Developer",
+  "company": "CloudPulse",
+  "location": "Remote - UK",
+  "mode": "remote",
+  "salary": "\u00a335,000 - \u00a345,000",
+  "skills": [
+   "React",
+   "JavaScript",
+   "TypeScript",
+   "HTML5",
+   "CSS3",
+   "Git",
+   "REST APIs"
+  ],
+  "description": "Kickstart your engineering career by building intuitive user interfaces for our cloud monitoring dashboard. You will collaborate closely with senior designers and backend developers to implement responsive features and fix bugs. We value curiosity, enthusiasm for learning, and a collaborative spirit. You will receive dedicated mentorship, regular code reviews, and structured learning time to help you grow rapidly into a confident software professional.",
+  "apply_url": "#"
+ },
+ {
+  "title": "Lead Frontend Architect",
+  "company": "FinScale",
+  "location": "Singapore",
+  "mode": "onsite",
+  "salary": "SGD 140,000 - SGD 180,000",
+  "skills": [
+   "React",
+   "TypeScript",
+   "Micro-frontends",
+   "State Management",
+   "Performance Optimization",
+   "Webpack",
+   "CI/CD"
+  ],
+  "description": "Lead the frontend evolution of our enterprise financial platform. You will define the technical roadmap, establish architectural standards across multiple squads, and drive the migration to a micro-frontend architecture. Our team values deep technical expertise, user-centric design, and pragmatic problem-solving. You will collaborate with product managers and security teams to deliver secure, lightning-fast banking experiences to clients across the Asia-Pacific region.",
+  "apply_url": "#"
+ },
+ {
+  "title": "Mid-Level Frontend Engineer",
+  "company": "AuraHealth",
+  "location": "Remote - India",
+  "mode": "remote",
+  "salary": "\u20b91,800,000 - \u20b92,400,000",
+  "skills": [
+   "React",
+   "TypeScript",
+   "Redux",
+   "Material-UI",
+   "Jest",
+   "Cypress",
+   "REST APIs"
+  ],
+  "description": "Build patient-facing web applications that make healthcare management seamless and accessible. You will develop complex forms, integrate secure APIs, and ensure cross-browser compatibility. We value empathy, clean code, and continuous improvement. Working in a distributed agile environment, you will participate in daily standups, sprint planning, and architectural discussions, helping us shape the future of digital health solutions.",
+  "apply_url": "#"
+ },
+ {
+  "title": "Frontend Engineer",
+  "company": "NexusDynamics",
+  "location": "Pune",
+  "mode": "hybrid",
+  "salary": "\u20b91,200,000 - \u20b91,600,000",
+  "skills": [
+   "React",
+   "TypeScript",
+   "HTML5",
+   "CSS3",
+   "Git",
+   "React Query",
+   "Vite"
+  ],
+  "description": "Develop modern analytics dashboards for our enterprise logistics platform. You will build reusable UI components, manage asynchronous data fetching, and ensure high accessibility standards. Our team culture emphasizes technical excellence, psychological safety, and work-life balance. You will work alongside talented engineers and designers in a fast-paced environment where your creative solutions to complex UI challenges are always welcomed.",
+  "apply_url": "#"
+ },
+ {
+  "title": "Principal Frontend Engineer",
+  "company": "MetroGrid",
+  "location": "New York",
+  "mode": "onsite",
+  "salary": "$180,000 - $220,000",
+  "skills": [
+   "React",
+   "TypeScript",
+   "WebSockets",
+   "Performance Profiling",
+   "Design Systems",
+   "Webpack",
+   "Node.js"
+  ],
+  "description": "Drive the frontend strategy for real-time smart city infrastructure monitoring tools. You will handle complex data visualization challenges, optimize high-frequency WebSocket streams, and champion frontend best practices. We value visionary thinking, rigorous engineering standards, and cross-functional leadership. You will partner with executive leadership and core infrastructure teams to build resilient systems that power modern urban environments.",
+  "apply_url": "#"
+ },
+ {
+  "title": "Senior Frontend Developer",
+  "company": "HyperRetail",
+  "location": "Berlin",
+  "mode": "hybrid",
+  "salary": "\u20ac70,000 - \u20ac85,000",
+  "skills": [
+   "React",
+   "TypeScript",
+   "Next.js",
+   "GraphQL",
+   "Styled Components",
+   "Jest",
+   "Docker"
+  ],
+  "description": "Create high-converting e-commerce storefronts and immersive shopping experiences for global brands. You will build server-rendered React applications, optimize core web vitals, and maintain our shared design system. Our team values diversity, innovation, and agile delivery. You will work in cross-functional feature teams where experimentation is encouraged and every engineer has a direct influence on the final product experience.",
+  "apply_url": "#"
+ },
+ {
+  "title": "Frontend Software Engineer",
+  "company": "DataSphere",
+  "location": "Hyderabad",
+  "mode": "onsite",
+  "salary": "\u20b91,500,000 - \u20b92,000,000",
+  "skills": [
+   "React",
+   "TypeScript",
+   "Redux Toolkit",
+   "Tailwind CSS",
+   "Jest",
+   "REST APIs",
+   "Git"
+  ],
+  "description": "Develop data exploration tools that empower data scientists to visualize massive datasets effortlessly. You will build interactive charting components, implement efficient state management, and ensure robust test coverage. We value attention to detail, collaborative problem solving, and continuous skill development. You will join an energetic engineering hub in Hyderabad focused on delivering enterprise-grade software solutions.",
+  "apply_url": "#"
+ },
+ {
+  "title": "Senior Full-Stack Engineer",
+  "company": "AetherPay",
+  "location": "New York",
+  "mode": "onsite",
+  "salary": "$160,000 - $190,000",
+  "skills": [
+   "TypeScript",
+   "React",
+   "Node.js",
+   "PostgreSQL",
+   "GraphQL",
+   "Docker",
+   "Jest"
+  ],
+  "description": "Join our core product team to build high-throughput payment gateways and real-time transaction processing dashboards using modern web technologies. You will collaborate closely with product managers and UX designers to deliver seamless user experiences for millions of global merchants. Our engineering culture values rigorous automated testing, clean architecture, rapid iteration, and continuous learning. We encourage proactive problem solvers who take full ownership of features from initial concept through to production deployment and monitoring.",
+  "apply_url": "#"
+ },
+ {
+  "title": "Full-Stack Software Engineer",
+  "company": "Verdant Logistics",
+  "location": "London",
+  "mode": "hybrid",
+  "salary": "\u00a375,000 - \u00a390,000",
+  "skills": [
+   "JavaScript",
+   "Python",
+   "Django",
+   "React",
+   "Redis",
+   "PostgreSQL",
+   "AWS"
+  ],
+  "description": "Help us revolutionize supply chain visibility by building robust logistics tracking applications and interactive mapping interfaces. You will design scalable backend services and responsive frontend components that empower dispatchers worldwide. We value code simplicity, empathetic peer reviews, and pragmatic technical decisions over chasing trends. If you enjoy tackling complex spatial data challenges and working in a collaborative, cross-functional environment, you will thrive on our growing engineering team.",
+  "apply_url": "#"
+ },
+ {
+  "title": "Lead Full-Stack Engineer",
+  "company": "CloudPulse Analytics",
+  "location": "Pune",
+  "mode": "onsite",
+  "salary": "\u20b922,00,000 - \u20b928,00,000",
+  "skills": [
+   "Java",
+   "Spring Boot",
+   "React",
+   "TypeScript",
+   "MySQL",
+   "Kubernetes",
+   "Kafka"
+  ],
+  "description": "Build powerful SaaS analytics products that help enterprise teams visualize infrastructure performance metrics instantly. You will own the entire feature lifecycle from database schema design to intuitive client-side visualization components. Our engineering team fosters an environment of psychological safety, continuous feedback, and high autonomy. We look for engineers who care deeply about performance optimization, developer experience, and writing maintainable code that scales gracefully under heavy concurrent loads.",
+  "apply_url": "#"
+ },
+ {
+  "title": "Principal Full-Stack Engineer",
+  "company": "Hyperion Health",
+  "location": "Remote (India)",
+  "mode": "remote",
+  "salary": "\u20b930,00,000 - \u20b940,00,000",
+  "skills": [
+   "Node.js",
+   "Express",
+   "React",
+   "MongoDB",
+   "AWS",
+   "Docker",
+   "TypeScript"
+  ],
+  "description": "Join our distributed engineering squad to build secure telemedicine portals and patient management systems that comply with strict privacy standards. You will develop scalable microservices and accessible user interfaces that connect doctors and patients seamlessly. We deeply value asynchronous communication, work-life balance, and compassionate teamwork. If you are passionate about healthcare technology and want to make a tangible impact on patient outcomes from the comfort of your home, apply today.",
+  "apply_url": "#"
+ },
+ {
+  "title": "Junior Full-Stack Developer",
+  "company": "OmniRetail",
+  "location": "Chennai",
+  "mode": "hybrid",
+  "salary": "\u20b912,00,000 - \u20b916,00,000",
+  "skills": [
+   "JavaScript",
+   "React",
+   "Node.js",
+   "Tailwind CSS",
+   "PostgreSQL",
+   "REST APIs",
+   "Git"
+  ],
+  "description": "Shape the next generation of e-commerce storefront builder tools used by independent boutique brands globally. You will build lightning-fast web applications, component libraries, and robust backend APIs that drive high conversion rates. Our team values creativity, rapid experimentation, user-centric thinking, and collaborative problem solving. We are looking for a versatile engineer who is eager to learn new paradigms and take pride in crafting delightful digital shopping experiences.",
+  "apply_url": "#"
+ },
+ {
+  "title": "Full-Stack Product Engineer",
+  "company": "Nexus EduTech",
+  "location": "Remote (EU)",
+  "mode": "remote",
+  "salary": "\u20ac65,000 - \u20ac85,000",
+  "skills": [
+   "TypeScript",
+   "Next.js",
+   "Node.js",
+   "PostgreSQL",
+   "Prisma",
+   "Docker",
+   "CI/CD"
+  ],
+  "description": "Empower educators and students worldwide by building interactive online learning platforms and collaborative virtual classrooms. You will design scalable server-side architectures and engaging frontend learning modules used in thousands of schools. We value inclusivity, mentorship, continuous improvement, and robust software craftsmanship. Join our fully remote European team and help us shape the future of digital education through thoughtful engineering and innovative product design.",
+  "apply_url": "#"
+ },
+ {
+  "title": "Mid-Level Full-Stack Engineer",
+  "company": "Stellar Travel",
+  "location": "London",
+  "mode": "hybrid",
+  "salary": "\u00a360,000 - \u00a372,000",
+  "skills": [
+   "React",
+   "TypeScript",
+   "Go",
+   "GraphQL",
+   "PostgreSQL",
+   "AWS",
+   "Docker"
+  ],
+  "description": "Transform how people discover and book dream vacations by building cutting-edge itinerary planning tools and recommendation engines. You will develop modern web applications with rich user interfaces and high-performance backend microservices. Our team culture emphasizes curiosity, open debate, data-driven decisions, and celebrating collective wins. We seek a passionate engineer who loves travel, values great design, and enjoys solving intricate architectural challenges in a fast-paced environment.",
+  "apply_url": "#"
+ },
+ {
+  "title": "Full-Stack Software Engineer",
+  "company": "BioSync Labs",
+  "location": "New York",
+  "mode": "onsite",
+  "salary": "$140,000 - $170,000",
+  "skills": [
+   "Python",
+   "FastAPI",
+   "React",
+   "TypeScript",
+   "PostgreSQL",
+   "Docker",
+   "AWS"
+  ],
+  "description": "Build advanced laboratory information management systems that accelerate biotech research and genomic sequencing workflows. You will create secure data pipelines, intuitive research dashboards, and robust backend services that handle massive scientific datasets. We value rigorous scientific thinking, precision, clean code, and collaborative innovation. If you want your engineering skills to directly contribute to breakthroughs in life sciences and medical research, this is the ideal opportunity for you.",
+  "apply_url": "#"
+ },
+ {
+  "title": "Senior Machine Learning Engineer",
+  "company": "Apex AI Labs",
+  "location": "Pune",
+  "mode": "onsite",
+  "salary": "\u20b91,800,000 - \u20b92,400,000",
+  "skills": [
+   "Python",
+   "PyTorch",
+   "TensorRT",
+   "Docker",
+   "Kubernetes",
+   "OpenCV",
+   "CI/CD"
+  ],
+  "description": "Join our dynamic team in Pune to build scalable computer vision pipelines that process high-resolution satellite imagery in real time. You will collaborate closely with data scientists and backend engineers to optimize model deployment using TensorRT and ONNX Runtime. Our engineering culture values rigorous code reviews, continuous learning, and robust testing practices. We seek proactive problem solvers who are passionate about scaling deep learning models to production environments with minimal latency and high availability.",
+  "apply_url": "#"
+ },
+ {
+  "title": "Machine Learning Engineer",
+  "company": "Nordic Data Systems",
+  "location": "Remote (EU)",
+  "mode": "remote",
+  "salary": "\u20ac75,000 - \u20ac95,000",
+  "skills": [
+   "Python",
+   "Apache Spark",
+   "MLflow",
+   "Kafka",
+   "AWS",
+   "Scikit-Learn",
+   "Docker"
+  ],
+  "description": "As a remote machine learning engineer based in the EU, you will design and maintain distributed recommendation systems handling millions of daily active users. You will leverage Apache Spark and MLflow to streamline our feature engineering and experiment tracking workflows. We deeply value asynchronous communication, ownership, and writing clean, maintainable code. If you enjoy solving complex personalization challenges and collaborating in a globally distributed, trust-based engineering team, we would love to hear from you.",
+  "apply_url": "#"
+ },
+ {
+  "title": "Junior Machine Learning Engineer",
+  "company": "Maple Leaf Analytics",
+  "location": "Toronto",
+  "mode": "hybrid",
+  "salary": "$85,000 - $110,000 CAD",
+  "skills": [
+   "Python",
+   "Hugging Face",
+   "PyTorch",
+   "FastAPI",
+   "Git",
+   "SQL",
+   "Docker"
+  ],
+  "description": "We are looking for a talented junior machine learning engineer to join our hybrid team in Toronto. You will build and evaluate natural language processing models for financial document analysis and automated summarization. Working alongside senior researchers, you will clean datasets, fine-tune transformer models using Hugging Face, and deploy microservices via FastAPI. Our team values curiosity, mentorship, and a collaborative spirit. This is an exceptional opportunity to accelerate your career in applied AI.",
+  "apply_url": "#"
+ },
+ {
+  "title": "Lead Machine Learning Engineer",
+  "company": "Thames Quant Tech",
+  "location": "London",
+  "mode": "onsite",
+  "salary": "\u00a3110,000 - \u00a3140,000",
+  "skills": [
+   "Python",
+   "C++",
+   "Kubernetes",
+   "TensorFlow",
+   "Kafka",
+   "Prometheus",
+   "Linux"
+  ],
+  "description": "Step into a lead role at our London office to architect low-latency predictive trading models and quantitative feature stores. You will optimize inference performance using C++ and Python while mentoring junior engineers on best practices in MLOps. Our engineering team values extreme performance, mathematical rigor, and flawless execution. You will work directly with quantitative researchers to bridge the gap between experimental research and high-frequency production deployment systems.",
+  "apply_url": "#"
+ },
+ {
+  "title": "Machine Learning Engineer",
+  "company": "Merlion FinTech Solutions",
+  "location": "Singapore",
+  "mode": "hybrid",
+  "salary": "S$100,000 - S$135,000",
+  "skills": [
+   "Python",
+   "XGBoost",
+   "Neo4j",
+   "Airflow",
+   "Databricks",
+   "SQL",
+   "Docker"
+  ],
+  "description": "Join our hybrid engineering hub in Singapore to build robust fraud detection models using advanced graph neural networks and gradient boosting. You will design automated monitoring pipelines to detect model drift and data quality issues in real time. We value rapid iteration, data-driven decision-making, and strong cross-functional collaboration with risk analysts. You will play a pivotal role in securing our digital payment ecosystem against sophisticated emerging threats.",
+  "apply_url": "#"
+ },
+ {
+  "title": "Machine Learning Engineer",
+  "company": "Spree Software GmbH",
+  "location": "Berlin",
+  "mode": "hybrid",
+  "salary": "\u20ac70,000 - \u20ac90,000",
+  "skills": [
+   "Python",
+   "PyTorch",
+   "LangChain",
+   "AWS",
+   "Docker",
+   "GraphQL",
+   "CI/CD"
+  ],
+  "description": "Based in Berlin, our hybrid team is scaling multimodal generative AI applications for creative industries. You will build scalable inference endpoints and implement automated evaluation frameworks for large language and image models. We value creative autonomy, open-source contribution, and sustainable work habits. If you thrive in a fast-paced startup environment where you can shape technical strategy from day one, join our growing AI group.",
+  "apply_url": "#"
+ },
+ {
+  "title": "Senior MLOps Engineer",
+  "company": "CloudScale ML",
+  "location": "Remote (EU)",
+  "mode": "remote",
+  "salary": "\u20ac85,000 - \u20ac115,000",
+  "skills": [
+   "Kubernetes",
+   "Terraform",
+   "Python",
+   "Kubeflow",
+   "AWS",
+   "Prometheus",
+   "Docker"
+  ],
+  "description": "As a remote machine learning infrastructure engineer, you will build and maintain our enterprise-wide MLOps platform used by dozens of data science teams. You will automate model training pipelines, implement secure feature stores, and optimize GPU cluster utilization on Kubernetes. Our team values infrastructure as code, robust automation, and operational excellence. We are looking for an experienced platform builder who loves empowering other developers with seamless AI tooling.",
+  "apply_url": "#"
+ },
+ {
+  "title": "Principal Machine Learning Engineer",
+  "company": "Vistara Health AI",
+  "location": "Pune",
+  "mode": "onsite",
+  "salary": "\u20b92,200,000 - \u20b93,000,000",
+  "skills": [
+   "Python",
+   "PyTorch",
+   "OpenCV",
+   "Docker",
+   "SQL",
+   "Linux",
+   "TensorFlow"
+  ],
+  "description": "Join our onsite research and development team in Pune to build diagnostic support tools for medical imaging using deep learning. You will implement state-of-the-art segmentation algorithms and ensure strict data privacy compliance during model training. We value empathy, scientific rigor, and ethical AI development. Your work will directly impact patient outcomes by assisting clinicians in making faster, more accurate diagnoses using advanced computer vision technologies.",
+  "apply_url": "#"
+ },
+ {
+  "title": "Senior LLM Infrastructure Engineer",
+  "company": "NeuraCloud Systems",
+  "location": "Remote (US)",
+  "mode": "remote",
+  "salary": "$170,000 - $210,000",
+  "skills": [
+   "PyTorch",
+   "Kubernetes",
+   "vLLM",
+   "TensorRT-LLM",
+   "Python",
+   "AWS",
+   "CUDA"
+  ],
+  "description": "Join our core infrastructure team to build scalable serving platforms for massive generative models. You will optimize inference latency, manage multi-node GPU clusters, and implement cutting-edge quantization techniques. Our engineering culture values robust automation, transparent communication, and continuous learning. We look for engineers who are passionate about pushing the boundaries of hardware efficiency and distributed systems reliability in production environments.",
+  "apply_url": "#"
+ },
+ {
+  "title": "Applied AI Research Scientist",
+  "company": "Cognitive Horizon",
+  "location": "Remote (EU)",
+  "mode": "remote",
+  "salary": "EUR 85,000 - EUR 110,000",
+  "skills": [
+   "Transformers",
+   "LangChain",
+   "Fine-tuning",
+   "Python",
+   "Hugging Face",
+   "Vector DBs",
+   "PEFT"
+  ],
+  "description": "We are seeking a creative researcher to bridge the gap between academic language models and enterprise applications. You will design novel retrieval-augmented generation pipelines, fine-tune open-source architectures, and evaluate model safety. The team thrives on experimentation, rigorous benchmarking, and collaborative problem solving. You will have the freedom to explore state-of-the-art methodologies and deploy your solutions to impact thousands of global daily users.",
+  "apply_url": "#"
+ },
+ {
+  "title": "Lead Generative AI Engineer",
+  "company": "Apex Dynamics",
+  "location": "Bengaluru",
+  "mode": "hybrid",
+  "salary": "INR 35,00,000 - INR 45,00,000",
+  "skills": [
+   "Python",
+   "OpenAI API",
+   "LangChain",
+   "FastAPI",
+   "PostgreSQL",
+   "Docker",
+   "Milvus"
+  ],
+  "description": "Lead a dynamic team of developers building domain-specific conversational assistants and automated document processing tools. You will architect robust backend microservices, integrate complex LLM workflows, and mentor junior engineers. Our workplace champions ownership, rapid prototyping, and customer-centric design. If you enjoy solving ambiguous architectural challenges and leading technical direction in a fast-paced environment, this is the ideal role for you.",
+  "apply_url": "#"
+ },
+ {
+  "title": "Junior Prompt Engineer",
+  "company": "Synthetix Labs",
+  "location": "Pune",
+  "mode": "onsite",
+  "salary": "INR 8,00,000 - INR 12,00,000",
+  "skills": [
+   "Prompt Design",
+   "Python",
+   "JSON",
+   "Git",
+   "NLP Basics",
+   "Testing",
+   "Markdown"
+  ],
+  "description": "Kickstart your career in artificial intelligence by designing, testing, and refining prompts for various commercial LLM applications. You will collaborate closely with product managers and data scientists to evaluate output quality, reduce hallucinations, and curate evaluation datasets. We value curiosity, attention to detail, and a strong foundational understanding of language models. You will receive extensive mentorship and hands-on experience with modern AI tooling.",
+  "apply_url": "#"
+ },
+ {
+  "title": "Machine Learning Operations Engineer",
+  "company": "Vortex AI Solutions",
+  "location": "Mumbai",
+  "mode": "hybrid",
+  "salary": "INR 22,00,000 - INR 28,00,000",
+  "skills": [
+   "MLflow",
+   "Docker",
+   "Kubernetes",
+   "Python",
+   "Terraform",
+   "Azure",
+   "CI/CD"
+  ],
+  "description": "Take charge of our machine learning pipelines and ensure seamless deployment of large language models into production. You will build automated monitoring systems to track model drift, latency, and resource utilization across cloud environments. Our engineering group prioritizes reliability, infrastructure as code, and proactive security practices. We need a meticulous practitioner who treats AI models like traditional software artifacts.",
+  "apply_url": "#"
+ },
+ {
+  "title": "AI Product Developer",
+  "company": "InnoVerse Technologies",
+  "location": "Delhi NCR",
+  "mode": "onsite",
+  "salary": "INR 15,00,000 - INR 20,00,000",
+  "skills": [
+   "React",
+   "Node.js",
+   "Python",
+   "OpenAI",
+   "Tailwind CSS",
+   "TypeScript",
+   "REST APIs"
+  ],
+  "description": "Build delightful user-facing web applications powered by advanced language models and generative tools. You will craft intuitive frontend interfaces and connect them to scalable backend AI microservices. We value rapid iteration, empathetic user design, and strong cross-functional teamwork. You will work directly with founders to translate complex AI capabilities into simple, elegant products that solve real-world customer problems every day.",
+  "apply_url": "#"
+ },
+ {
+  "title": "Principal AI Architect",
+  "company": "OmniMind Corp",
+  "location": "Bengaluru",
+  "mode": "onsite",
+  "salary": "INR 50,00,000 - INR 65,00,000",
+  "skills": [
+   "System Design",
+   "LLMs",
+   "Distributed Systems",
+   "Cloud Architecture",
+   "Python",
+   "Security",
+   "Vector Search"
+  ],
+  "description": "Shape the future of enterprise AI by designing our next-generation multi-agent architecture and autonomous reasoning platforms. You will guide executive technology strategy, review complex system designs, and collaborate with top-tier research talent. Our culture thrives on radical candor, visionary thinking, and technical excellence. We are looking for a seasoned leader who has successfully scaled enterprise-grade machine learning systems from conception to global production.",
+  "apply_url": "#"
+ },
+ {
+  "title": "AI Integration Engineer",
+  "company": "Quantum Leap Tech",
+  "location": "Pune",
+  "mode": "hybrid",
+  "salary": "INR 18,00,000 - INR 24,00,000",
+  "skills": [
+   "Python",
+   "FastAPI",
+   "GraphQL",
+   "LangChain",
+   "Redis",
+   "Docker",
+   "Vector Databases"
+  ],
+  "description": "Integrate cutting-edge large language model capabilities into our existing suite of enterprise SaaS products. You will build secure middleware, optimize retrieval pipelines, and ensure low-latency API responses for global clients. Our team values pragmatic engineering, clean codebases, and strong unit testing standards. You will play a pivotal role in transforming traditional software workflows into intelligent, AI-driven experiences.",
+  "apply_url": "#"
+ },
+ {
+  "title": "Senior DevOps Engineer",
+  "company": "CloudSprint Technologies",
+  "location": "Remote (India)",
+  "mode": "remote",
+  "salary": "\u20b924,00,000 - \u20b932,00,000",
+  "skills": [
+   "Kubernetes",
+   "Terraform",
+   "AWS",
+   "Docker",
+   "Prometheus",
+   "ArgoCD",
+   "Python",
+   "Go"
+  ],
+  "description": "Join our core platform team to build scalable Kubernetes clusters and automated CI/CD pipelines that empower dozens of product engineering squads. You will design robust infrastructure as code frameworks, enhance system observability, and drive reliability initiatives across our microservices architecture. Our team values deep technical curiosity, proactive problem solving, and a collaborative mindset focused on developer autonomy and frictionless deployments.",
+  "apply_url": "#"
+ },
+ {
+  "title": "Junior Platform Engineer",
+  "company": "MetroStack Berlin",
+  "location": "Berlin",
+  "mode": "onsite",
+  "salary": "\u20ac55,000 - \u20ac65,000",
+  "skills": [
+   "Docker",
+   "Linux",
+   "Bash",
+   "GitHub Actions",
+   "AWS",
+   "Python",
+   "Ansible"
+  ],
+  "description": "We are seeking a junior platform engineer to help maintain and scale our containerized development and production environments. You will assist in writing infrastructure automation scripts, monitoring system performance metrics, and triaging deployment issues alongside experienced engineers. Our engineering culture emphasizes continuous learning, blameless post-mortems, and building resilient systems from the ground up while supporting a supportive and inclusive team environment.",
+  "apply_url": "#"
+ },
+ {
+  "title": "Lead Infrastructure Engineer",
+  "company": "Aegis Security Systems",
+  "location": "London",
+  "mode": "hybrid",
+  "salary": "\u00a385,000 - \u00a3105,000",
+  "skills": [
+   "AWS",
+   "Terraform",
+   "Kubernetes",
+   "Vault",
+   "Datadog",
+   "Helm",
+   "Go",
+   "Security Compliance"
+  ],
+  "description": "Lead the design and implementation of our global cloud infrastructure, focusing on zero-trust security and high availability across multi-region deployments. You will architect enterprise-grade networking, enforce strict compliance standards, and mentor team members on modern cloud-native practices. We value rigorous engineering standards, transparent communication, and a security-first mindset that never compromises on operational velocity or agility.",
+  "apply_url": "#"
+ },
+ {
+  "title": "Principal Platform Engineer",
+  "company": "Apex Cloud Solutions",
+  "location": "Remote (US)",
+  "mode": "remote",
+  "salary": "$150,000 - $185,000",
+  "skills": [
+   "Kubernetes",
+   "AWS",
+   "Terraform",
+   "Go",
+   "Datadog",
+   "Spacelift",
+   "GraphQL",
+   "Docker"
+  ],
+  "description": "Shape the future of our internal developer platform by creating self-service provisioning tools and streamlining our software delivery lifecycle. You will build robust integrations between cloud services, optimize resource utilization costs, and champion best practices in system architecture. Our team thrives on innovation, technical excellence, and fostering a culture where every engineer can experiment, learn, and deliver impact rapidly.",
+  "apply_url": "#"
+ },
+ {
+  "title": "DevOps Engineer",
+  "company": "Nordic Sync AB",
+  "location": "Remote (EU)",
+  "mode": "remote",
+  "salary": "\u20ac70,000 - \u20ac90,000",
+  "skills": [
+   "Kubernetes",
+   "GCP",
+   "Terraform",
+   "Grafana",
+   "Kafka",
+   "Python",
+   "GitLab CI"
+  ],
+  "description": "Help us scale our distributed microservices platform supporting millions of active users across Europe. You will automate deployment workflows, improve logging pipelines, and ensure seamless disaster recovery procedures. We value pragmatic engineering solutions, strong cross-functional collaboration, and a healthy work-life balance that encourages sustainable development practices and continuous professional growth.",
+  "apply_url": "#"
+ },
+ {
+  "title": "Site Reliability Engineer",
+  "company": "FinScale Mumbai",
+  "location": "Mumbai",
+  "mode": "hybrid",
+  "salary": "\u20b918,00,000 - \u20b926,00,000",
+  "skills": [
+   "AWS",
+   "Kubernetes",
+   "PostgreSQL",
+   "Prometheus",
+   "Terraform",
+   "Python",
+   "Linux",
+   "Jenkins"
+  ],
+  "description": "Drive the reliability and performance of our financial transaction processing systems through advanced automation and proactive observability. You will manage complex cloud environments, optimize database performance bottlenecks, and participate in an on-call rotation. Our engineering team values meticulous attention to detail, high ethical standards, and relentless dedication to system uptime and security.",
+  "apply_url": "#"
+ },
+ {
+  "title": "DevOps Engineer",
+  "company": "Vanguard Media London",
+  "location": "London",
+  "mode": "hybrid",
+  "salary": "\u00a365,000 - \u00a380,000",
+  "skills": [
+   "AWS",
+   "Docker",
+   "GitHub Actions",
+   "Terraform",
+   "Node.js",
+   "Cloudflare",
+   "Datadog"
+  ],
+  "description": "Build and maintain the robust deployment pipelines powering our high-traffic digital publishing platforms. You will collaborate closely with frontend and backend developers to ensure fast, reliable releases and optimal cloud resource management. We value creativity, open communication, and a passion for modern web technologies and infrastructure automation.",
+  "apply_url": "#"
+ },
+ {
+  "title": "Junior Systems Administrator",
+  "company": "Apex Cloud Solutions",
+  "location": "Mumbai",
+  "mode": "onsite",
+  "salary": "\u20b912,00,000 - \u20b917,00,000",
+  "skills": [
+   "Linux",
+   "Bash",
+   "Python",
+   "AWS",
+   "Nagios",
+   "Docker",
+   "Git"
+  ],
+  "description": "Join our platform operations center to ensure the continuous availability of our core infrastructure services. You will monitor system health, respond to incident alerts, and automate routine operational tasks using modern scripting languages. Our team values operational rigor, teamwork, and a continuous improvement mindset.",
+  "apply_url": "#"
+ },
+ {
+  "title": "Senior iOS Engineer",
+  "company": "VeloceTech",
+  "location": "Chennai",
+  "mode": "onsite",
+  "salary": "\u20b925L - \u20b935L",
+  "skills": [
+   "Swift",
+   "SwiftUI",
+   "Combine",
+   "UIKit",
+   "XCTest",
+   "CI/CD",
+   "Git"
+  ],
+  "description": "As a Senior iOS Engineer at VeloceTech in Chennai, you will architect and build high-performance native applications using Swift and SwiftUI. You will collaborate closely with product managers and UI designers to deliver seamless user experiences. Our team values clean architecture, proactive problem solving, rigorous code reviews, and continuous learning. You will take ownership of core modules, mentor junior developers, and drive technical excellence across our mobile engineering practice while ensuring top-tier app performance and stability.",
+  "apply_url": "#"
+ },
+ {
+  "title": "Android Engineer",
+  "company": "BytePulse Solutions",
+  "location": "Pune",
+  "mode": "hybrid",
+  "salary": "\u20b912L - \u20b918L",
+  "skills": [
+   "Kotlin",
+   "Jetpack Compose",
+   "Coroutines",
+   "Room",
+   "Retrofit",
+   "JUnit",
+   "Git"
+  ],
+  "description": "Join BytePulse Solutions in Pune as an Android Engineer to develop feature-rich mobile applications used by millions. You will build scalable UI components, integrate complex REST APIs, and optimize memory usage on modern Android devices. We value collaborative teamwork, robust automated testing, architectural integrity, and agile delivery. You will work alongside talented engineers, designers, and QA specialists to push the boundaries of what our mobile platform can achieve in a fast-paced environment.",
+  "apply_url": "#"
+ },
+ {
+  "title": "Flutter Engineer",
+  "company": "NimbusCloud Mobile",
+  "location": "Remote, India",
+  "mode": "remote",
+  "salary": "\u20b918L - \u20b928L",
+  "skills": [
+   "Flutter",
+   "Dart",
+   "Provider",
+   "BLoC",
+   "REST APIs",
+   "Firebase",
+   "Git"
+  ],
+  "description": "NimbusCloud Mobile is seeking a Remote Flutter Engineer to design and maintain cross-platform applications with native-level performance. You will build responsive user interfaces, manage state efficiently, and integrate third-party services for our global client base. Our team values flexibility, transparent communication, writing maintainable code, and user-centric design. You will enjoy complete autonomy over your daily workflow while contributing significantly to our core product offerings and establishing best practices for state management.",
+  "apply_url": "#"
+ },
+ {
+  "title": "Lead Android Engineer",
+  "company": "NorthStar Mobility",
+  "location": "Toronto",
+  "mode": "hybrid",
+  "salary": "$130K - $160K",
+  "skills": [
+   "Kotlin",
+   "Coroutines",
+   "Jetpack Compose",
+   "Dagger/Hilt",
+   "MVVM",
+   "Gradle",
+   "CI/CD"
+  ],
+  "description": "As a Lead Android Engineer at NorthStar Mobility in Toronto, you will spearhead the development of our flagship navigation and transit applications. You will define the technical roadmap, mentor engineers, and implement cutting-edge background location and mapping features. Our engineering culture emphasizes innovation, rigorous peer reviews, mentorship, and high code quality. You will collaborate with product leadership to shape the future of urban mobility software while ensuring scalability, battery efficiency, and exceptional app store ratings.",
+  "apply_url": "#"
+ },
+ {
+  "title": "Junior iOS Engineer",
+  "company": "AppSphere Dynamics",
+  "location": "Hyderabad",
+  "mode": "onsite",
+  "salary": "\u20b96L - \u20b910L",
+  "skills": [
+   "Swift",
+   "UIKit",
+   "CocoaPods",
+   "Git",
+   "Xcode",
+   "REST APIs",
+   "JSON"
+  ],
+  "description": "AppSphere Dynamics in Hyderabad is looking for a Junior iOS Engineer to help build delightful consumer-facing applications. You will write clean Swift code, implement custom UI designs, and assist in debugging and resolving production issues. We value curiosity, enthusiasm for mobile technology, collaborative learning, and strong foundational knowledge. You will be supported by senior mentors who will guide your professional growth while you contribute directly to feature development, unit testing, and code quality maintenance.",
+  "apply_url": "#"
+ },
+ {
+  "title": "Senior Flutter Engineer",
+  "company": "Zenith App Labs",
+  "location": "Remote, India",
+  "mode": "remote",
+  "salary": "\u20b922L - \u20b932L",
+  "skills": [
+   "Flutter",
+   "Dart",
+   "Riverpod",
+   "Method Channels",
+   "GraphQL",
+   "Fastlane",
+   "Git"
+  ],
+  "description": "Zenith App Labs invites a Senior Flutter Engineer to join our remote team and build enterprise-grade cross-platform apps. You will lead architecture decisions, optimize rendering performance, and mentor other developers on clean coding standards. Our team values technical rigor, work-life balance, asynchronous collaboration, and user empathy. You will take charge of complex feature integrations, bridge native modules when necessary, and ensure our applications deliver flawless performance across both iOS and Android devices.",
+  "apply_url": "#"
+ },
+ {
+  "title": "Principal Mobile Architect",
+  "company": "Apex Mobile Corp",
+  "location": "Mumbai",
+  "mode": "hybrid",
+  "salary": "\u20b940L - \u20b955L",
+  "skills": [
+   "Swift",
+   "Kotlin",
+   "Flutter",
+   "Microservices",
+   "Security",
+   "Architecture",
+   "CI/CD"
+  ],
+  "description": "Apex Mobile Corp in Mumbai is seeking a Principal Mobile Architect to direct our multi-platform strategy across iOS, Android, and Flutter. You will establish design patterns, evaluate emerging technologies, and oversee security standards for our financial products. Our culture values strategic thinking, technical authority, cross-functional collaboration, and uncompromising security. You will guide engineering squads, influence executive decision making, and ensure our mobile portfolio remains scalable, resilient, and compliant with industry regulations.",
+  "apply_url": "#"
+ },
+ {
+  "title": "Android Engineer",
+  "company": "PixelCraft Studio",
+  "location": "Toronto",
+  "mode": "onsite",
+  "salary": "$95K - $120K",
+  "skills": [
+   "Kotlin",
+   "Jetpack Compose",
+   "ExoPlayer",
+   "Coroutines",
+   "Room",
+   "Retrofit",
+   "Mockito"
+  ],
+  "description": "PixelCraft Studio in Toronto is looking for a mid-level Android Engineer to build immersive media streaming applications. You will work with media playback libraries, implement custom UI themes, and optimize network requests for low-bandwidth environments. We value creativity, ownership, continuous improvement, and collaborative problem solving. You will work closely with our design and backend teams to ship exciting new features while maintaining high test coverage and robust app stability standards.",
+  "apply_url": "#"
+ },
+ {
+  "title": "Senior Cloud Security Architect",
+  "company": "ApexSecu",
+  "location": "Remote (US)",
+  "mode": "remote",
+  "salary": "$160,000 - $190,000",
+  "skills": [
+   "AWS",
+   "Terraform",
+   "Kubernetes",
+   "IAM",
+   "Python",
+   "Docker",
+   "SIEM"
+  ],
+  "description": "You will design and implement resilient cloud security architecture across our multi-region AWS environments while collaborating with engineering teams to embed threat modeling into the software lifecycle. We value proactive communication, rigorous automation, and a deep understanding of zero-trust network principles. You will also lead incident response drills, mentor junior engineers, and drive compliance initiatives to maintain our enterprise SOC2 certifications.",
+  "apply_url": "#"
+ },
+ {
+  "title": "Application Security Engineer",
+  "company": "VanguardShield",
+  "location": "New York",
+  "mode": "hybrid",
+  "salary": "$150,000 - $180,000",
+  "skills": [
+   "AppSec",
+   "Java",
+   "GitHub Actions",
+   "OWASP",
+   "Burp Suite",
+   "SonarQube",
+   "Snyk"
+  ],
+  "description": "You will build automated vulnerability scanners and secure CI/CD pipelines to protect our core financial transaction platform. Our team values collaborative problem solving, defensive coding practices, and rapid response to emerging threats. You will audit legacy codebases, partner with developers to remediate critical findings, and continuously improve our application security posture against sophisticated external attacks.",
+  "apply_url": "#"
+ },
+ {
+  "title": "Threat Detection Engineer",
+  "company": "CyberPulse Technologies",
+  "location": "Mumbai",
+  "mode": "onsite",
+  "salary": "\u20b92,200,000 - \u20b92,800,000",
+  "skills": [
+   "Splunk",
+   "EDR",
+   "Python",
+   "Incident Response",
+   "Linux",
+   "TCP/IP",
+   "Wireshark"
+  ],
+  "description": "You will develop advanced threat detection rules and manage our centralized SIEM infrastructure to protect critical customer data. The security team values analytical thinking, automation first mindsets, and continuous learning. You will investigate complex security alerts, perform deep forensic analysis on compromised endpoints, and tune detection algorithms to minimize false positives while maximizing our overall operational readiness.",
+  "apply_url": "#"
+ },
+ {
+  "title": "Information Security Engineer",
+  "company": "CipherNest Labs",
+  "location": "Delhi NCR",
+  "mode": "hybrid",
+  "salary": "\u20b91,800,000 - \u20b92,400,000",
+  "skills": [
+   "Go",
+   "Vault",
+   "TLS",
+   "Kubernetes",
+   "OAuth2",
+   "PKI",
+   "gRPC"
+  ],
+  "description": "You will build and maintain our cryptographic key management systems and zero-trust service meshes. Our engineering culture emphasizes code craftsmanship, peer reviews, and secure-by-design principles. You will collaborate with product managers to evaluate cryptographic libraries, implement robust authentication flows, and ensure our microservices communicate securely across distributed global clusters.",
+  "apply_url": "#"
+ },
+ {
+  "title": "Penetration Tester",
+  "company": "SecuraGlobal",
+  "location": "Berlin",
+  "mode": "onsite",
+  "salary": "\u20ac75,000 - \u20ac95,000",
+  "skills": [
+   "Penetration Testing",
+   "Metasploit",
+   "Burp Suite",
+   "Python",
+   "Linux",
+   "OWASP Top 10",
+   "Network Security"
+  ],
+  "description": "You will conduct comprehensive penetration tests against our web applications, APIs, and cloud infrastructure to uncover hidden vulnerabilities before malicious actors do. We value curiosity, ethical hacking expertise, and clear technical writing. You will author detailed security assessment reports, provide actionable remediation advice to development squads, and help run internal bug bounty programs.",
+  "apply_url": "#"
+ },
+ {
+  "title": "DevSecOps Engineer",
+  "company": "IronWall Systems",
+  "location": "London",
+  "mode": "hybrid",
+  "salary": "\u00a380,000 - \u00a3100,000",
+  "skills": [
+   "GCP",
+   "Kubernetes",
+   "Terraform",
+   "Falco",
+   "Docker",
+   "Python",
+   "CI/CD"
+  ],
+  "description": "You will architect automated security guardrails and compliance monitoring tools for our fast-growing Kubernetes clusters in GCP. The platform team values pragmatic security solutions, developer velocity, and robust infrastructure as code. You will define security policies, manage container image scanning pipelines, and educate engineering teams on secure cloud deployment strategies.",
+  "apply_url": "#"
+ },
+ {
+  "title": "Junior Security Analyst",
+  "company": "ApexSecu",
+  "location": "Remote (US)",
+  "mode": "remote",
+  "salary": "$90,000 - $115,000",
+  "skills": [
+   "Python",
+   "Linux",
+   "Bash",
+   "TCP/IP",
+   "Wireshark",
+   "Git",
+   "Splunk"
+  ],
+  "description": "You will assist in triaging daily security alerts and writing python automation scripts to streamline our incident response workflow. We value eagerness to learn, foundational networking knowledge, and strong attention to detail. You will support senior engineers during security investigations, maintain documentation for our runbooks, and participate in security awareness training sessions for new hires.",
+  "apply_url": "#"
+ },
+ {
+  "title": "Identity and Access Management Engineer",
+  "company": "VanguardShield",
+  "location": "New York",
+  "mode": "onsite",
+  "salary": "$170,000 - $210,000",
+  "skills": [
+   "Okta",
+   "SAML",
+   "OIDC",
+   "Active Directory",
+   "LDAP",
+   "Python",
+   "IAM"
+  ],
+  "description": "You will lead our global identity and access management strategy, implementing modern authentication protocols and multi-factor solutions across all corporate applications. Our team values architectural rigor, user-centric security design, and robust governance models. You will oversee provisioning automation, manage directory services, and audit access controls to maintain compliance with strict international privacy regulations.",
+  "apply_url": "#"
+ },
+ {
+  "title": "Junior QA Automation Engineer",
+  "company": "Vortex Labs",
+  "location": "Berlin",
+  "mode": "hybrid",
+  "salary": "EUR 45,000 - 55,000",
+  "skills": [
+   "JavaScript",
+   "Cypress",
+   "Git",
+   "Jest",
+   "HTML/CSS",
+   "Postman",
+   "Agile"
+  ],
+  "description": "Vortex Labs is seeking an enthusiastic Junior QA Automation Engineer to help us build robust end-to-end testing suites for our core web applications. You will work closely with developers to write clean automated tests, report bugs, and ensure high quality standards are met prior to release. Our engineering team values curiosity, continuous learning, collaboration, and a strong user-first mindset. This is a fantastic opportunity to kickstart your career in software testing with supportive mentorship.",
+  "apply_url": "#"
+ },
+ {
+  "title": "Senior Test Automation Architect",
+  "company": "CloudScale Global",
+  "location": "Remote (EU)",
+  "mode": "remote",
+  "salary": "EUR 80,000 - 95,000",
+  "skills": [
+   "Python",
+   "PyTest",
+   "Docker",
+   "Kubernetes",
+   "CI/CD",
+   "AWS",
+   "Selenium"
+  ],
+  "description": "CloudScale Global is looking for a Senior Test Automation Architect to design and implement scalable testing frameworks across our distributed cloud infrastructure. You will lead automation strategy, mentor team members, and integrate robust testing pipelines into our continuous delivery workflows. Our engineering culture values technical excellence, architectural integrity, proactive problem-solving, and automation-first approaches. Join our fully remote team and help shape the future of our scalable enterprise platforms.",
+  "apply_url": "#"
+ },
+ {
+  "title": "SDET - Mobile Platforms",
+  "company": "AppPulse Technologies",
+  "location": "Remote (US)",
+  "mode": "remote",
+  "salary": "USD 130,000 - 150,000",
+  "skills": [
+   "Appium",
+   "Kotlin",
+   "Swift",
+   "XCTest",
+   "Espresso",
+   "Bitrise",
+   "GraphQL"
+  ],
+  "description": "AppPulse Technologies is hiring a Software Development Engineer in Test to build and maintain cutting-edge automation frameworks for our iOS and Android applications. You will create reliable mobile test suites, optimize test execution speeds, and collaborate with product teams to catch defects early. Our team values craftsmanship, attention to detail, code quality, and user experience. Help us deliver seamless, crash-free mobile experiences to millions of active users across the United States.",
+  "apply_url": "#"
+ },
+ {
+  "title": "QA Lead",
+  "company": "DataSphere Financial",
+  "location": "London",
+  "mode": "hybrid",
+  "salary": "GBP 70,000 - 85,000",
+  "skills": [
+   "Java",
+   "RestAssured",
+   "Selenium",
+   "Jira",
+   "SQL",
+   "Jenkins",
+   "Performance Testing"
+  ],
+  "description": "DataSphere Financial needs a dedicated QA Lead to oversee testing operations for our high-frequency trading and banking portals. You will define testing strategies, manage manual and automated test execution, and coordinate release quality across multiple squads. Our organization values rigorous financial compliance, transparency, accountability, and teamwork. You will play a pivotal role in ensuring absolute system reliability and security for our institutional clients in the heart of London.",
+  "apply_url": "#"
+ },
+ {
+  "title": "Principal QA Engineer",
+  "company": "Global Nexus",
+  "location": "Remote (Global)",
+  "mode": "remote",
+  "salary": "USD 140,000 - 170,000",
+  "skills": [
+   "TypeScript",
+   "Playwright",
+   "Microservices",
+   "Jest",
+   "GitHub Actions",
+   "Security Testing",
+   "AWS"
+  ],
+  "description": "Global Nexus is seeking a Principal QA Engineer to spearhead quality initiatives across our globally distributed microservices ecosystem. You will architect enterprise-wide test automation standards, evaluate emerging testing tools, and drive quality metrics across all engineering departments. We value innovation, decentralized leadership, mentorship, and uncompromising software quality. Join our borderless team and define the quality standards that power our next-generation SaaS products.",
+  "apply_url": "#"
+ },
+ {
+  "title": "Performance QA Engineer",
+  "company": "Apex Media",
+  "location": "New York",
+  "mode": "onsite",
+  "salary": "USD 115,000 - 135,000",
+  "skills": [
+   "JMeter",
+   "Gatling",
+   "Grafana",
+   "Prometheus",
+   "Python",
+   "Linux",
+   "Datadog"
+  ],
+  "description": "Apex Media is looking for a Performance QA Engineer to test, analyze, and optimize our high-traffic streaming and content delivery networks. You will simulate massive user loads, identify system bottlenecks, and collaborate with backend engineers to tune server performance. Our New York engineering team values speed, resilience, data-driven decisions, and open communication. Help us deliver lightning-fast digital entertainment experiences to audiences worldwide.",
+  "apply_url": "#"
+ },
+ {
+  "title": "Automation QA Specialist",
+  "company": "Urban Logistics",
+  "location": "Berlin",
+  "mode": "onsite",
+  "salary": "EUR 55,000 - 68,000",
+  "skills": [
+   "C#",
+   ".NET",
+   "SpecFlow",
+   "Selenium",
+   "Azure DevOps",
+   "SQL",
+   "Postman"
+  ],
+  "description": "Urban Logistics is seeking an Automation QA Specialist to build comprehensive test suites for our supply chain management software. You will develop automated regression tests, participate in sprint planning, and ensure seamless integration of our logistics tools. Our Berlin office values punctuality, pragmatic engineering, teamwork, and continuous improvement. Come build reliable software solutions that keep global supply chains moving efficiently every single day.",
+  "apply_url": "#"
+ },
+ {
+  "title": "Security and QA Engineer",
+  "company": "CyberShield Systems",
+  "location": "London",
+  "mode": "onsite",
+  "salary": "GBP 65,000 - 80,000",
+  "skills": [
+   "Python",
+   "OWASP ZAP",
+   "Burp Suite",
+   "Docker",
+   "CI/CD Pipelines",
+   "Bash",
+   "Jest"
+  ],
+  "description": "CyberShield Systems is hiring a Security and QA Engineer to integrate vulnerability scanning and functional test automation into our security products. You will write automated security tests, perform functional validations, and help developers remediate vulnerabilities before deployment. Our London-based team values cyber resilience, rigorous standards, creative problem solving, and collaboration. Protect critical enterprise infrastructure while building advanced automated testing frameworks.",
+  "apply_url": "#"
+ },
+ {
+  "title": "Engineering Manager",
+  "company": "Aether Cloud Solutions",
+  "location": "Remote (EU)",
+  "mode": "remote",
+  "salary": "EUR 110,000 - 130,000",
+  "skills": [
+   "Kubernetes",
+   "Go",
+   "Terraform",
+   "AWS",
+   "CI/CD",
+   "Distributed Systems",
+   "gRPC"
+  ],
+  "description": "Lead a distributed team of engineers building high-throughput cloud infrastructure and automation pipelines. You will guide technical strategy, mentor senior talent, and drive key architectural decisions across global data centers. Our team values deep collaboration, rigorous system design, proactive communication, and continuous learning. You will partner closely with product management and security teams to deliver reliable, scalable enterprise services that empower thousands of developers worldwide while fostering an inclusive and empowering remote engineering culture.",
+  "apply_url": "#"
+ },
+ {
+  "title": "Senior Engineering Manager",
+  "company": "Apex Fintech Inc",
+  "location": "New York",
+  "mode": "hybrid",
+  "salary": "USD 210,000 - 240,000",
+  "skills": [
+   "Java",
+   "Spring Boot",
+   "Kafka",
+   "PostgreSQL",
+   "Microservices",
+   "Docker",
+   "Redis"
+  ],
+  "description": "Direct a talented group of backend engineers developing real-time payment processing and fraud detection systems. You will oversee project execution, cultivate engineering excellence, and champion robust coding practices in a fast-paced environment. The team values transparency, psychological safety, data-driven decision making, and technical ownership. You will collaborate with compliance and product stakeholders to scale our financial platform securely, ensuring low latency and high availability for millions of daily global transactions.",
+  "apply_url": "#"
+ },
+ {
+  "title": "Director of Engineering",
+  "company": "Vanguard Logistics",
+  "location": "Singapore",
+  "mode": "onsite",
+  "salary": "SGD 150,000 - 180,000",
+  "skills": [
+   "Python",
+   "React",
+   "Node.js",
+   "AWS",
+   "GraphQL",
+   "Machine Learning",
+   "Agile"
+  ],
+  "description": "Manage a dynamic engineering organization focused on modernizing our global supply chain visibility platform and route optimization algorithms. You will mentor managers, define long-term technological roadmaps, and align engineering goals with core business objectives. Our culture prioritizes innovation, agility, customer-centricity, and continuous improvement. You will work alongside data scientists and product leaders to deploy machine learning models and high-performance APIs that streamline international freight movement and inventory tracking.",
+  "apply_url": "#"
+ },
+ {
+  "title": "Engineering Manager",
+  "company": "Zenith Health Tech",
+  "location": "Pune",
+  "mode": "hybrid",
+  "salary": "INR 3,500,000 - 4,500,000",
+  "skills": [
+   "React",
+   "TypeScript",
+   "Node.js",
+   "PostgreSQL",
+   "Jest",
+   "Docker",
+   "Express"
+  ],
+  "description": "Guide a multidisciplinary engineering team building secure telemedicine applications and patient data analytics dashboards. You will oversee daily sprint planning, code quality standards, and career development for junior and mid-level developers. The team values empathy, compliance, rigorous testing, and cross-functional teamwork. You will collaborate with healthcare professionals and product managers to deliver intuitive, HIPAA-compliant digital health solutions that improve patient outcomes and streamline clinical workflows across hospitals.",
+  "apply_url": "#"
+ },
+ {
+  "title": "Engineering Manager",
+  "company": "Nova Retail Group",
+  "location": "Hyderabad",
+  "mode": "onsite",
+  "salary": "INR 2,800,000 - 3,600,000",
+  "skills": [
+   "Java",
+   "Angular",
+   "MySQL",
+   "Spring",
+   "Redis",
+   "Kubernetes",
+   "Jenkins"
+  ],
+  "description": "Drive the development of our next-generation omnichannel e-commerce platform and inventory management engine. You will lead a passionate group of full-stack engineers, manage technical debt, and establish robust delivery pipelines. Our engineering values center around operational excellence, user-first design, fast experimentation, and robust automation. You will partner with UX designers and marketing teams to build seamless shopping experiences capable of handling massive traffic spikes during global flash sales.",
+  "apply_url": "#"
+ },
+ {
+  "title": "Data Engineering Manager",
+  "company": "Meridian Data Corp",
+  "location": "London",
+  "mode": "hybrid",
+  "salary": "GBP 95,000 - 115,000",
+  "skills": [
+   "Python",
+   "Spark",
+   "Airflow",
+   "Snowflake",
+   "AWS",
+   "SQL",
+   "Scala"
+  ],
+  "description": "Lead our core data engineering and business intelligence platform team in building robust ingestion pipelines and data lakes. You will mentor senior engineers, architect scalable data storage solutions, and optimize cost efficiency across cloud environments. The team values technical curiosity, rigorous code reviews, data integrity, and open collaboration. You will work closely with data scientists and enterprise clients to deliver high-performance analytics infrastructure that powers advanced machine learning models and executive reporting.",
+  "apply_url": "#"
+ },
+ {
+  "title": "Software Engineering Manager",
+  "company": "Quantum Cyber Security",
+  "location": "Remote (EU)",
+  "mode": "remote",
+  "salary": "EUR 95,000 - 115,000",
+  "skills": [
+   "C++",
+   "Rust",
+   "Linux",
+   "Python",
+   "gRPC",
+   "Prometheus",
+   "Docker"
+  ],
+  "description": "Direct a specialized software development team creating advanced threat intelligence and endpoint security monitoring agents. You will spearhead architectural reviews, oversee hiring and retention, and foster a culture of uncompromising quality and security awareness. Our team values defensive thinking, rapid incident response, creative problem solving, and peer mentorship. You will collaborate with threat researchers to translate complex vulnerability data into high-performance, resilient software protecting enterprise clients globally.",
+  "apply_url": "#"
+ },
+ {
+  "title": "VP of Engineering",
+  "company": "Bluefin Media",
+  "location": "London",
+  "mode": "onsite",
+  "salary": "GBP 120,000 - 145,000",
+  "skills": [
+   "Go",
+   "Node.js",
+   "AWS",
+   "Redis",
+   "Kafka",
+   "GraphQL",
+   "Kubernetes"
+  ],
+  "description": "Head our video streaming infrastructure and content delivery optimization engineering division. You will define the strategic technical vision, scale high-availability media pipelines, and lead multiple agile squads. The team values creativity, resilience, rapid prototyping, and technical craftsmanship. You will partner with product owners and broadcast partners to deliver ultra-low-latency live streaming and personalized content recommendations to millions of active daily subscribers around the world.",
+  "apply_url": "#"
+ },
+ {
+  "title": "Principal UX Engineer",
+  "company": "Apex Digital",
+  "location": "Remote (US)",
+  "mode": "remote",
+  "salary": "$145,000 - $175,000",
+  "skills": [
+   "React",
+   "TypeScript",
+   "Tailwind CSS",
+   "Storybook",
+   "Accessibility WCAG",
+   "Design Systems",
+   "Figma"
+  ],
+  "description": "You will build next generation design systems and accessible component libraries for our enterprise analytics suite using React and Tailwind. Our team values rigorous user testing, inclusive design practices, and tight collaboration between engineering and product. You will lead architecture decisions for our front end design infrastructure, mentor junior engineers, and drive accessibility compliance across all customer facing web applications.",
+  "apply_url": "#"
+ },
+ {
+  "title": "Senior UX Engineer",
+  "company": "Lumina Labs",
+  "location": "Bengaluru",
+  "mode": "hybrid",
+  "salary": "\u20b924,00,000 - \u20b932,00,000",
+  "skills": [
+   "Flutter",
+   "Dart",
+   "Figma",
+   "UI Prototyping",
+   "REST APIs",
+   "Animation",
+   "User Research"
+  ],
+  "description": "Join our core product team to build immersive mobile applications and cross platform interfaces using Flutter and modern design tokens. We deeply value creative problem solving, rapid prototyping, and user empathy. You will partner closely with product managers to translate complex workflows into intuitive user experiences, conduct usability studies, and write clean, maintainable code that bridges the gap between design and technical implementation.",
+  "apply_url": "#"
+ },
+ {
+  "title": "Product Designer",
+  "company": "Vortex Systems",
+  "location": "Pune",
+  "mode": "onsite",
+  "salary": "\u20b912,00,000 - \u20b916,00,000",
+  "skills": [
+   "Figma",
+   "Wireframing",
+   "User Testing",
+   "Data Visualization",
+   "Design Thinking",
+   "HTML/CSS",
+   "Information Architecture"
+  ],
+  "description": "We are looking for a talented designer to build intuitive dashboards and data visualization tools for cloud infrastructure management. Our team values clean aesthetics, data driven decisions, and scalable design patterns. You will own the end to end user journey from wireframes to high fidelity mockups, collaborate with backend engineers to ensure feasible implementation, and establish new interaction paradigms for complex technical data.",
+  "apply_url": "#"
+ },
+ {
+  "title": "Frontend UX Engineer",
+  "company": "Nexa Technologies",
+  "location": "New York",
+  "mode": "hybrid",
+  "salary": "$120,000 - $140,000",
+  "skills": [
+   "Vue.js",
+   "Sass",
+   "JavaScript",
+   "Webpack",
+   "CSS Grid",
+   "Figma",
+   "Jest"
+  ],
+  "description": "You will build high performance web interfaces for our financial technology platform using Vue.js and Sass. The team values rigorous code quality, continuous integration, and seamless user experiences under tight performance budgets. You will bridge design and engineering by maintaining our component library, optimizing rendering performance, and ensuring pixel perfect execution of complex financial workflows.",
+  "apply_url": "#"
+ },
+ {
+  "title": "Lead Product Designer",
+  "company": "Zenith Media",
+  "location": "Delhi NCR",
+  "mode": "onsite",
+  "salary": "\u20b918,00,000 - \u20b925,00,000",
+  "skills": [
+   "Figma",
+   "Adobe XD",
+   "Prototyping",
+   "User Interviews",
+   "Interaction Design",
+   "Design Systems",
+   "User Journeys"
+  ],
+  "description": "Help us build the future of digital publishing tools by designing sleek web applications for content creators. We value creative autonomy, minimalist design principles, and collaborative iteration. You will conduct user interviews, create interactive prototypes, and design seamless editing interfaces that empower millions of creators worldwide to tell their stories effortlessly.",
+  "apply_url": "#"
+ },
+ {
+  "title": "UX Engineer",
+  "company": "CloudScale Inc",
+  "location": "Hyderabad",
+  "mode": "hybrid",
+  "salary": "\u20b915,00,000 - \u20b920,00,000",
+  "skills": [
+   "React",
+   "CSS3",
+   "Markdown",
+   "Figma",
+   "Next.js",
+   "UI/UX",
+   "Git"
+  ],
+  "description": "You will build robust developer portals and documentation hubs using React and modern CSS frameworks. Our team values developer empathy, clear communication, and rapid iteration cycles. You will design and code interactive code playground components, streamline navigation architecture, and ensure that our technical products are as delightful to use as they are powerful.",
+  "apply_url": "#"
+ },
+ {
+  "title": "UX Designer",
+  "company": "Aether Health",
+  "location": "Remote (US)",
+  "mode": "remote",
+  "salary": "$110,000 - $135,000",
+  "skills": [
+   "Figma",
+   "User Research",
+   "Accessibility",
+   "Wireframing",
+   "HealthTech Standards",
+   "Prototyping",
+   "Information Architecture"
+  ],
+  "description": "Design compassionate and intuitive patient portals and clinician dashboards for our digital health ecosystem. We value ethical design, strict privacy standards, and collaborative cross functional teamwork. You will run workshops, map user journeys, and create accessible prototypes that simplify critical healthcare interactions for diverse populations of patients and medical professionals.",
+  "apply_url": "#"
+ },
+ {
+  "title": "Junior Product Designer",
+  "company": "OmniFlow Solutions",
+  "location": "Bengaluru",
+  "mode": "onsite",
+  "salary": "\u20b98,00,000 - \u20b912,00,000",
+  "skills": [
+   "Figma",
+   "Interaction Design",
+   "HTML/CSS",
+   "JavaScript",
+   "User Testing",
+   "Wireframing",
+   "Responsive Design"
+  ],
+  "description": "Join our enterprise automation squad to build intuitive workflow builders and drag and drop interface tools. The team values structural simplicity, inventive problem solving, and rigorous usability testing. You will design complex node based editing interfaces, collaborate closely with frontend developers to ensure smooth drag and drop performance, and shape the core interaction model of our platform.",
+  "apply_url": "#"
+ },
+ {
+  "title": "Senior Site Reliability Engineer",
+  "company": "CloudScale Inc",
+  "location": "Remote (US)",
+  "mode": "remote",
+  "salary": "$160,000 - $195,000",
+  "skills": [
+   "Kubernetes",
+   "Terraform",
+   "Go",
+   "AWS",
+   "Prometheus",
+   "Datadog",
+   "CI/CD"
+  ],
+  "description": "Join our core platform engineering team to build scalable and resilient multi cloud infrastructure that powers thousands of microservices. You will design automated failover mechanisms, improve our continuous deployment pipelines, and optimize cloud expenditure across global regions. Our engineering culture values radical transparency, blameless postmortems, proactive automation, and continuous learning. We encourage every team member to take ownership of production stability while fostering an environment of psychological safety and innovation.",
+  "apply_url": "#"
+ },
+ {
+  "title": "Site Reliability Engineer",
+  "company": "Aether Technologies",
+  "location": "Berlin",
+  "mode": "hybrid",
+  "salary": "\u20ac75,000 - \u20ac90,000",
+  "skills": [
+   "Kubernetes",
+   "Prometheus",
+   "Grafana",
+   "Python",
+   "Linux",
+   "Docker",
+   "OpenTelemetry"
+  ],
+  "description": "Help us scale our high throughput financial transaction processing platform by building robust monitoring and alerting systems. You will collaborate with developers to instrument applications, define service level objectives, and respond to critical production incidents on a rotating schedule. We value rigorous engineering standards, pragmatic problem solving, and empathetic collaboration. You will have the autonomy to experiment with modern observability tooling and lead initiatives that directly enhance our system availability and performance.",
+  "apply_url": "#"
+ },
+ {
+  "title": "Lead Site Reliability Engineer",
+  "company": "Nexus Data Systems",
+  "location": "Singapore",
+  "mode": "onsite",
+  "salary": "SGD 130,000 - SGD 160,000",
+  "skills": [
+   "AWS",
+   "Kubernetes",
+   "Terraform",
+   "Chaos Engineering",
+   "Golang",
+   "Kafka",
+   "Datadog"
+  ],
+  "description": "Lead our SRE practice by defining enterprise reliability strategies and mentoring engineers across multiple agile squads. You will architect disaster recovery solutions, drive infrastructure as code migrations, and spearhead root cause analysis for complex distributed failures. Our team values technical excellence, mentorship, data driven decision making, and sustainable on call practices. You will partner closely with product leadership to balance feature velocity with system stability and scalability.",
+  "apply_url": "#"
+ },
+ {
+  "title": "Junior Site Reliability Engineer",
+  "company": "Vanguard Cloud Labs",
+  "location": "Mumbai",
+  "mode": "hybrid",
+  "salary": "\u20b98,00,000 - \u20b912,00,000",
+  "skills": [
+   "Linux",
+   "Python",
+   "Docker",
+   "Git",
+   "Bash",
+   "Networking",
+   "AWS"
+  ],
+  "description": "Begin your SRE journey by helping us maintain and scale our distributed cloud infrastructure. You will write automation scripts for routine tasks, assist with incident response triage, and participate in improving our monitoring dashboards. We value curiosity, eagerness to learn, strong fundamentals in computer science, and a collaborative mindset. You will receive dedicated mentorship from senior engineers, hands on training with modern cloud native tools, and clear pathways for career growth.",
+  "apply_url": "#"
+ },
+ {
+  "title": "Staff Site Reliability Engineer",
+  "company": "Apex FinTech Solutions",
+  "location": "Chennai",
+  "mode": "onsite",
+  "salary": "\u20b918,00,000 - \u20b924,00,000",
+  "skills": [
+   "Kubernetes",
+   "Java",
+   "MySQL",
+   "Prometheus",
+   "Terraform",
+   "AWS",
+   "Ansible"
+  ],
+  "description": "Drive the reliability and performance of our core payment gateway handling millions of daily transactions. You will design fault tolerant architectures, optimize database query performance, and implement rigorous security and compliance guardrails. Our engineering culture values accountability, meticulous attention to detail, rapid iteration, and open communication. You will work alongside world class engineers to ensure our financial services remain secure, compliant, and continuously available to our global customer base.",
+  "apply_url": "#"
+ },
+ {
+  "title": "Site Reliability Engineer",
+  "company": "Meridian Cloud Corp",
+  "location": "London",
+  "mode": "remote",
+  "salary": "\u00a380,000 - \u00a395,000",
+  "skills": [
+   "Terraform",
+   "AWS",
+   "Python",
+   "Datadog",
+   "Kubernetes",
+   "Kafka",
+   "Docker"
+  ],
+  "description": "Build and scale our serverless data ingestion pipelines and real time analytics infrastructure. You will automate infrastructure provisioning, enhance application security postures, and build comprehensive observability suites. We value curiosity, collaborative problem solving, pragmatic engineering, and continuous improvement. You will enjoy a flexible working environment with regular team syncs, learning stipends, and ample opportunities to influence our technical roadmap while working alongside talented peers across Europe.",
+  "apply_url": "#"
+ },
+ {
+  "title": "Senior Site Reliability Engineer",
+  "company": "Stellar SaaS Systems",
+  "location": "London",
+  "mode": "hybrid",
+  "salary": "\u00a390,000 - \u00a3110,000",
+  "skills": [
+   "Kubernetes",
+   "Terraform",
+   "AWS",
+   "Golang",
+   "Prometheus",
+   "ArgoCD",
+   "Helm"
+  ],
+  "description": "Architect and implement highly scalable infrastructure platforms to support our rapidly expanding enterprise customer base. You will lead cloud migration projects, establish service level agreements, and automate security patching across all environments. Our team values innovation, resilience, autonomy, and cross functional teamwork. You will have significant influence over our architectural decisions and play a pivotal role in ensuring our software delivery lifecycle remains fast, secure, and completely dependable.",
+  "apply_url": "#"
+ },
+ {
+  "title": "Site Reliability Engineer",
+  "company": "Quantum Logistics",
+  "location": "Berlin",
+  "mode": "onsite",
+  "salary": "\u20ac65,000 - \u20ac80,000",
+  "skills": [
+   "Kubernetes",
+   "Docker",
+   "Python",
+   "Linux",
+   "Grafana",
+   "Terraform",
+   "PostgreSQL"
+  ],
+  "description": "Join our logistics tech platform team to ensure the high availability of our route optimization and fleet tracking services. You will build automated testing suites for infrastructure, manage container orchestration platforms, and participate in incident management. We value simplicity, operational rigor, diversity of thought, and proactive communication. You will be supported with continuous learning resources and flexible hybrid working arrangements to help you balance your professional and personal life effectively.",
+  "apply_url": "#"
+ },
+ {
+  "title": "Senior Cloud Architect",
+  "company": "Cloudscale Networks",
+  "location": "London",
+  "mode": "hybrid",
+  "salary": "\u00a395,000 - \u00a3115,000",
+  "skills": [
+   "AWS",
+   "Terraform",
+   "Kubernetes",
+   "Docker",
+   "Python",
+   "CI/CD",
+   "IAM",
+   "Linux"
+  ],
+  "description": "Join our infrastructure team to design and implement highly scalable multi-cloud architectures for enterprise banking clients. You will build resilient disaster recovery systems and automate infrastructure provisioning using modern pipeline tools. Our engineering culture values rigorous peer review, continuous learning, collaboration, and proactive security practices. We need a seasoned professional who can mentor junior architects and lead complex technical migrations with confidence and precision.",
+  "apply_url": "#"
+ },
+ {
+  "title": "Principal Solutions Architect",
+  "company": "Aether Solutions",
+  "location": "New York",
+  "mode": "onsite",
+  "salary": "$160,000 - $190,000",
+  "skills": [
+   "GCP",
+   "Microservices",
+   "Istio",
+   "PostgreSQL",
+   "gRPC",
+   "OpenTelemetry",
+   "Bash",
+   "OAuth"
+  ],
+  "description": "We are seeking an experienced architect to spearhead our transition from legacy monolithic systems to a modular microservices architecture on Google Cloud Platform. You will build robust data pipelines, establish API gateways, and define cloud governance policies across global engineering squads. The team values pragmatic engineering, rapid prototyping, open communication, and high test coverage. You will collaborate closely with product managers and security leads to deliver secure, performant software solutions.",
+  "apply_url": "#"
+ },
+ {
+  "title": "Cloud Solutions Architect",
+  "company": "Apex Digital",
+  "location": "Remote (Global)",
+  "mode": "remote",
+  "salary": "$130,000 - $155,000",
+  "skills": [
+   "AWS Lambda",
+   "DynamoDB",
+   "Node.js",
+   "Serverless",
+   "Kafka",
+   "CloudWatch",
+   "TypeScript",
+   "CDK"
+  ],
+  "description": "Help us build the next generation of serverless analytics platforms that process petabytes of customer telemetry data daily. You will design event-driven architectures, optimize cloud spend, and establish infrastructure blueprints for our international development teams. Our distributed team values autonomy, async communication, technical curiosity, and robust documentation. This is a fully remote role where you will guide technical strategy and empower developers to ship reliable features faster.",
+  "apply_url": "#"
+ },
+ {
+  "title": "Cloud Architect",
+  "company": "Vanguard Infotech",
+  "location": "Pune",
+  "mode": "hybrid",
+  "salary": "\u20b92,200,000 - \u20b92,800,000",
+  "skills": [
+   "Azure",
+   "Docker",
+   "AKS",
+   "SQL Server",
+   "App Service",
+   "Redis",
+   "Jenkins",
+   "C#"
+  ],
+  "description": "We are looking for an energetic engineer to design scalable web applications and cloud migration strategies for our growing portfolio of retail clients. You will build reliable staging environments, configure load balancing, and troubleshoot network performance bottlenecks. The Pune engineering hub values mentorship, hands-on problem solving, cross-functional teamwork, and high code quality standards. You will work alongside talented developers to modernize enterprise software and drive digital transformation.",
+  "apply_url": "#"
+ },
+ {
+  "title": "Hybrid Cloud Architect",
+  "company": "Nimbus Core",
+  "location": "Remote (US)",
+  "mode": "remote",
+  "salary": "$145,000 - $175,000",
+  "skills": [
+   "Azure",
+   "Terraform",
+   "ExpressRoute",
+   "Active Directory",
+   "Grafana",
+   "Python",
+   "Vault",
+   "Ansible"
+  ],
+  "description": "Join our distributed platform engineering division to design and maintain secure hybrid cloud environments for healthcare organizations. You will build automated compliance auditing tools, configure secure VPN tunnels, and optimize database cluster performance. Our US-based remote team values empathy, deep work, continuous improvement, and strict adherence to privacy regulations. You will play a pivotal role in shaping our technical roadmap and ensuring our infrastructure meets rigorous compliance standards.",
+  "apply_url": "#"
+ },
+ {
+  "title": "Junior Solutions Architect",
+  "company": "Synergy Cloud Labs",
+  "location": "Hyderabad",
+  "mode": "onsite",
+  "salary": "\u20b9900,000 - \u20b91,300,000",
+  "skills": [
+   "AWS",
+   "Linux",
+   "Networking",
+   "Python",
+   "Git",
+   "JSON",
+   "Boto3",
+   "SQL"
+  ],
+  "description": "We need a junior professional to support our enterprise architecture team in designing and documenting cloud-native applications. You will build automated testing scripts, assist with cloud cost monitoring, and create architecture diagrams for client pitches. Our Hyderabad office values enthusiasm, willingness to learn, teamwork, and strong foundational knowledge of networking and operating systems. This is a fantastic opportunity to grow your career under the direct mentorship of senior cloud experts.",
+  "apply_url": "#"
+ },
+ {
+  "title": "Enterprise Solutions Architect",
+  "company": "Vertex Enterprise",
+  "location": "London",
+  "mode": "onsite",
+  "salary": "\u00a3110,000 - \u00a3135,000",
+  "skills": [
+   "Multi-Cloud",
+   "Kafka",
+   "Kubernetes",
+   "Prometheus",
+   "Go",
+   "Security",
+   "AWS",
+   "GCP"
+  ],
+  "description": "Lead the architecture practice for our financial technology division, designing ultra-low latency trading systems hosted across multiple cloud providers. You will build resilient failover mechanisms, enforce zero-trust security policies, and evaluate emerging cloud technologies. Our London team values technical excellence, strategic thinking, innovation, and collaborative problem-solving. You will act as the primary technical liaison between executive stakeholders and hands-on engineering squads during critical product launches.",
+  "apply_url": "#"
+ },
+ {
+  "title": "Senior Enterprise Architect",
+  "company": "Horizon Systems",
+  "location": "New York",
+  "mode": "hybrid",
+  "salary": "$175,000 - $205,000",
+  "skills": [
+   "AWS",
+   "API Gateway",
+   "GraphQL",
+   "Java",
+   "Spring Boot",
+   "Docker",
+   "Terraform",
+   "DynamoDB"
+  ],
+  "description": "Drive the technical design of our global enterprise software platform by building scalable SaaS integration patterns. You will design robust API strategies, establish disaster recovery protocols, and consult with enterprise clients on architectural best practices. Our New York engineering group values transparency, customer focus, constructive feedback, and high engineering standards. You will collaborate with product and engineering leaders to deliver resilient solutions that scale seamlessly with our rapid business growth.",
+  "apply_url": "#"
+ },
+ {
+  "title": "Senior Embedded Software Engineer",
+  "company": "Vortex IoT",
+  "location": "Remote (Global)",
+  "mode": "remote",
+  "salary": "$140,000 - $175,000",
+  "skills": [
+   "C++",
+   "FreeRTOS",
+   "ARM Cortex-M",
+   "MQTT",
+   "SPI",
+   "I2C",
+   "Git"
+  ],
+  "description": "Join our distributed team to build next-generation firmware for smart grid sensors. You will develop low-power drivers and secure communication stacks for edge devices deployed globally. Our engineering culture values rigorous testing, clean architecture, and collaborative problem solving. You will own the full software lifecycle from prototyping in the lab to over-the-air firmware updates in the field.",
+  "apply_url": "#"
+ },
+ {
+  "title": "Junior Firmware Developer",
+  "company": "Metropolis Smart Systems",
+  "location": "New York, NY",
+  "mode": "hybrid",
+  "salary": "$90,000 - $110,000",
+  "skills": [
+   "C",
+   "Python",
+   "Microcontrollers",
+   "Oscilloscopes",
+   "UART",
+   "Debugging"
+  ],
+  "description": "Help us build urban sensor nodes that monitor air quality and traffic flow across the city. You will write bare-metal C code, assist with hardware bring-up, and automate testing scripts in Python. We value curiosity, attention to detail, and a passion for sustainable technology. You will work closely with senior hardware and backend engineers in our downtown office to ship reliable connected devices.",
+  "apply_url": "#"
+ },
+ {
+  "title": "Principal IoT Systems Architect",
+  "company": "CloudBridge Devices",
+  "location": "Remote (US)",
+  "mode": "remote",
+  "salary": "$180,000 - $220,000",
+  "skills": [
+   "AWS IoT",
+   "Linux Kernel",
+   "Kubernetes",
+   "Security",
+   "C++",
+   "Python",
+   "Networking"
+  ],
+  "description": "Lead the architectural design of our scalable industrial IoT platform. You will define how millions of edge devices securely communicate with our cloud infrastructure while ensuring high availability and low latency. Our team values deep technical expertise, thoughtful mentorship, and robust security practices. You will collaborate with product management and engineering leaders to set the technical roadmap for our entire connected product ecosystem.",
+  "apply_url": "#"
+ },
+ {
+  "title": "Embedded Linux Engineer",
+  "company": "Apex Robotics",
+  "location": "Bengaluru, India",
+  "mode": "onsite",
+  "salary": "2,500,000 - 3,500,000 INR",
+  "skills": [
+   "Yocto",
+   "Linux Kernel",
+   "C++",
+   "Device Drivers",
+   "CAN bus",
+   "ROS2"
+  ],
+  "description": "Develop high-performance embedded Linux software for our autonomous industrial mobile robots. You will build custom Yocto distributions, write custom hardware drivers, and optimize real-time performance for sensor fusion algorithms. Our engineering hub values pragmatic engineering, relentless innovation, and peer-to-peer code reviews. You will work directly with our mechanical and AI teams to test software on physical hardware daily.",
+  "apply_url": "#"
+ },
+ {
+  "title": "IoT Hardware Integration Engineer",
+  "company": "SingaTech Sensors",
+  "location": "Singapore",
+  "mode": "hybrid",
+  "salary": "80,000 - 110,000 SGD",
+  "skills": [
+   "Altium Designer",
+   "C",
+   "BLE",
+   "LoRaWAN",
+   "Soldering",
+   "Power Management"
+  ],
+  "description": "Design and validate custom printed circuit boards for maritime tracking beacons. You will take schematics from concept through layout, prototype assembly, and regulatory compliance testing. Our team values craftsmanship, cross-functional communication, and rapid iteration. You will play a key role in ensuring our remote monitoring hardware can withstand harsh marine environments reliably for years.",
+  "apply_url": "#"
+ },
+ {
+  "title": "Mid-Level Embedded Engineer",
+  "company": "KronoWear",
+  "location": "Berlin, Germany",
+  "mode": "onsite",
+  "salary": "65,000 - 80,000 EUR",
+  "skills": [
+   "Nordic Semiconductor",
+   "C",
+   "Bluetooth Low Energy",
+   "Zephyr RTOS",
+   "Unit Testing",
+   "JTAG"
+  ],
+  "description": "Design firmware for our next-generation fitness wearables focusing on ultra-low power consumption and seamless smartphone connectivity. You will implement BLE profiles, optimize battery life, and write comprehensive unit tests using the Zephyr RTOS ecosystem. Our Berlin studio values work-life balance, diverse perspectives, and continuous learning. You will collaborate closely with app developers and industrial designers.",
+  "apply_url": "#"
+ },
+ {
+  "title": "Wireless Connectivity Firmware Engineer",
+  "company": "Aether Connected",
+  "location": "Remote (US)",
+  "mode": "remote",
+  "salary": "$130,000 - $160,000",
+  "skills": [
+   "Wi-Fi",
+   "TCP/IP",
+   "C",
+   "Embedded Security",
+   "RF Testing",
+   "FreeRTOS"
+  ],
+  "description": "Build robust wireless networking stacks for smart home automation hubs. You will optimize Wi-Fi and mesh networking performance in congested home environments and implement robust encryption standards. Our team values technical rigor, async collaboration, and simplicity in design. You will work with QA to simulate complex network topologies and ensure flawless user experiences across thousands of connected devices.",
+  "apply_url": "#"
+ },
+ {
+  "title": "Embedded Systems Test Engineer",
+  "company": "Quantum Medical Devices",
+  "location": "Berlin, Germany",
+  "mode": "hybrid",
+  "salary": "60,000 - 75,000 EUR",
+  "skills": [
+   "Python",
+   "Hardware-in-the-Loop",
+   "C++",
+   "CI/CD",
+   "FDA Compliance",
+   "Automated Testing"
+  ],
+  "description": "Ensure the absolute safety and reliability of our connected infusion pumps through automated hardware-in-the-loop testing. You will write Python frameworks to simulate fault conditions, verify firmware releases, and maintain our continuous integration pipelines. Our medical device team values uncompromising quality, meticulous documentation, and patient-first thinking. You will partner with regulatory and software teams to secure vital medical certifications.",
+  "apply_url": "#"
+ },
+ {
+  "title": "Senior Python Backend Engineer",
+  "company": "AetherCloud Labs",
+  "location": "Berlin",
+  "mode": "onsite",
+  "salary": "\u20ac70,000 - \u20ac85,000",
+  "skills": [
+   "Python",
+   "FastAPI",
+   "PostgreSQL",
+   "Docker",
+   "AWS",
+   "Redis",
+   "SQLAlchemy",
+   "Git",
+   "CI/CD"
+  ],
+  "description": "Build and scale multi-tenant microservices using Python and FastAPI to support our growing analytics platform. You will design reliable database schemas, optimize slow queries, and collaborate with frontend teams to ship customer-facing features. Our engineering culture values continuous learning, thorough code reviews, and proactive communication. We expect you to take ownership of features from conception through to deployment on AWS infrastructure while mentoring junior developers and contributing to our architectural decision-making processes.",
+  "apply_url": "#"
+ },
+ {
+  "title": "Go Backend Engineer",
+  "company": "VortexPay Technologies",
+  "location": "Remote (India)",
+  "mode": "remote",
+  "salary": "\u20b925,00,000 - \u20b935,00,000",
+  "skills": [
+   "Go",
+   "gRPC",
+   "Kafka",
+   "Kubernetes",
+   "PostgreSQL",
+   "Redis",
+   "Prometheus",
+   "Docker"
+  ],
+  "description": "Develop high-throughput payment processing pipelines in Go that handle millions of daily transactions with ultra-low latency. You will collaborate closely with product and security teams to ensure absolute reliability and strict regulatory compliance. We value clean code, pragmatic architecture, and rigorous automated testing. You will participate in on-call rotations, troubleshoot production incidents, and help shape our next-generation distributed transaction engine while working in a fast-paced and collaborative team environment.",
+  "apply_url": "#"
+ },
+ {
+  "title": "Mid-Level Java Developer",
+  "company": "Krypton Data Systems",
+  "location": "Bengaluru",
+  "mode": "hybrid",
+  "salary": "\u20b918,00,000 - \u20b924,00,000",
+  "skills": [
+   "Java",
+   "Spring Boot",
+   "Hibernate",
+   "MySQL",
+   "Maven",
+   "JUnit",
+   "Docker",
+   "Jenkins"
+  ],
+  "description": "Design robust enterprise integration services using Java and Spring Boot to connect legacy systems with modern cloud infrastructure. You will write clean, maintainable code, build comprehensive test suites, and participate in daily agile ceremonies. Our team values craftsmanship, empathy, and strong collaboration across global offices. You will work alongside experienced architects to refactor aging monoliths into scalable microservices while adhering to strict security and performance standards set by the enterprise sector.",
+  "apply_url": "#"
+ },
+ {
+  "title": "Lead Backend Architect",
+  "company": "NimbusCore Software",
+  "location": "Berlin",
+  "mode": "hybrid",
+  "salary": "\u20ac85,000 - \u20ac105,000",
+  "skills": [
+   "Go",
+   "Python",
+   "AWS",
+   "Kubernetes",
+   "Terraform",
+   "Kafka",
+   "PostgreSQL",
+   "System Design"
+  ],
+  "description": "Drive the technical roadmap for our core backend infrastructure by leading architectural designs in Go and Python. You will mentor engineers, define coding standards, and spearhead migration efforts toward a modern event-driven architecture. We value technical excellence, humility, and a strong sense of ownership. You will partner with executive stakeholders to align engineering goals with business objectives while maintaining a healthy, inclusive, and productive team culture focused on sustainable growth.",
+  "apply_url": "#"
+ },
+ {
+  "title": "Python ML Backend Engineer",
+  "company": "Zenith AI Platforms",
+  "location": "Remote (India)",
+  "mode": "remote",
+  "salary": "\u20b920,00,000 - \u20b928,00,000",
+  "skills": [
+   "Python",
+   "Django",
+   "Celery",
+   "Redis",
+   "Docker",
+   "AWS",
+   "MongoDB",
+   "PyTest"
+  ],
+  "description": "Build scalable RESTful APIs and asynchronous workers in Python to orchestrate complex machine learning model training and inference pipelines. You will optimize data pipelines, reduce processing bottlenecks, and integrate cutting-edge AI services into production applications. We value curiosity, rapid iteration, and collaborative problem-solving. You will work closely with data scientists and frontend engineers to deliver seamless AI-powered features while maintaining high code quality standards and robust test coverage.",
+  "apply_url": "#"
+ },
+ {
+  "title": "Junior Java Developer",
+  "company": "OmniLogistics Solutions",
+  "location": "Pune",
+  "mode": "onsite",
+  "salary": "\u20b912,00,000 - \u20b916,00,000",
+  "skills": [
+   "Java",
+   "Spring Boot",
+   "REST APIs",
+   "PostgreSQL",
+   "Git",
+   "Docker",
+   "Jenkins",
+   "JUnit"
+  ],
+  "description": "Develop resilient supply chain tracking services using Java and Spring Boot to provide real-time updates for global shipments. You will write efficient database queries, implement secure authentication flows, and help maintain our CI/CD pipelines. Our engineering team values mentorship, work-life balance, and constructive code reviews. You will assist in debugging complex distributed system issues and contribute to technical documentation to ensure smooth onboarding for new team members joining our growing hub.",
+  "apply_url": "#"
+ },
+ {
+  "title": "Principal Go Engineer",
+  "company": "CyberGuard Systems",
+  "location": "Chennai",
+  "mode": "hybrid",
+  "salary": "\u20b928,00,000 - \u20b938,00,000",
+  "skills": [
+   "Go",
+   "Concurrency",
+   "Elasticsearch",
+   "Kafka",
+   "Docker",
+   "Kubernetes",
+   "gRPC",
+   "Linux"
+  ],
+  "description": "Architect high-performance security monitoring tools and threat detection engines utilizing Go and concurrent processing patterns. You will analyze high-volume log streams, build fault-tolerant ingestion services, and collaborate with security researchers to operationalize new detection rules. We value security-first thinking, technical rigor, and independent problem-solving. You will have the autonomy to drive complex projects from conception to production while continuously optimizing system throughput and resource utilization across cloud environments.",
+  "apply_url": "#"
+ },
+ {
+  "title": "Senior Java Backend Engineer",
+  "company": "FinPulse India",
+  "location": "Mumbai",
+  "mode": "onsite",
+  "salary": "\u20b930,00,000 - \u20b940,00,000",
+  "skills": [
+   "Java",
+   "Spring Cloud",
+   "Kafka",
+   "Oracle DB",
+   "Kubernetes",
+   "Docker",
+   "Prometheus",
+   "Redis"
+  ],
+  "description": "Design and implement core banking microservices using Java, Spring Cloud, and modern messaging frameworks. You will ensure high availability, fault tolerance, and strict data consistency across distributed financial ledgers. Our team values meticulous attention to detail, collaborative engineering, and continuous improvement. You will participate in architectural reviews, write automated integration tests, and help maintain robust monitoring dashboards to guarantee optimal performance of critical financial transaction workflows.",
+  "apply_url": "#"
+ }
+]
