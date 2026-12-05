@@ -3,7 +3,7 @@ const wait = (ms = 800) => new Promise((r) => setTimeout(r, ms));
 const esc = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
 
 const SKILLS = ["Python","FastAPI","Django","Flask","React","Next.js","TypeScript","JavaScript","Node.js","PostgreSQL","pgvector","SQL","AWS","Docker","Kubernetes","PyTorch","LangChain","OpenAI","RAG","Tailwind CSS","GraphQL","Redis","Machine Learning","NLP","Terraform","CI/CD"];
-const CITIES = { bengaluru: "Bengaluru", bangalore: "Bengaluru", delhi: "Delhi", mumbai: "Mumbai", hyderabad: "Hyderabad", pune: "Pune", london: "London", berlin: "Berlin", singapore: "Singapore", "new york": "New York", "san francisco": "San Francisco" };
+const CITIES = { bengaluru: "Bengaluru", delhi: "Delhi", mumbai: "Mumbai", hyderabad: "Hyderabad", pune: "Pune", london: "London", berlin: "Berlin", singapore: "Singapore", "new york": "New York", "san francisco": "San Francisco" };
 
 export const SAMPLE_RESUME = `Aarav Mehta
 Full-stack engineer
