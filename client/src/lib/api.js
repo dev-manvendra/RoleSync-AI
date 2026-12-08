@@ -1,6 +1,6 @@
 import * as mock from "./mock.js";
 
-const BASE = (import.meta.env.VITE_API_URL || "").replace(/\/$/, "");
+const BASE = (import.meta.env.VITE_API_URL || "https://rolesync-ai.onrender.com").replace(/\/$/, "");
 export const DEMO = !BASE;
 
 async function request(path, options = {}) {
