@@ -105,31 +105,6 @@ python -m venv .venv
 pip install -r requirements.txt
 ```
 
-Create `server/.env`:
-
-```env
-DATABASE_URL=postgresql://USER:PASSWORD@HOST:5432/DBNAME
-
-# Chat model (OpenAI-compatible)
-LLM_API_KEY=your_api_key
-LLM_BASE_URL=https://generativelanguage.googleapis.com/v1beta/openai/
-LLM_MODEL=gemini-2.5-flash
-
-# Embeddings (falls back to LLM_API_KEY if EMBED_API_KEY is empty)
-EMBED_API_KEY=
-EMBED_BASE_URL=https://generativelanguage.googleapis.com/v1beta/openai/
-EMBED_MODEL=gemini-embedding-001
-EMBED_DIM=768
-
-# App
-ALLOWED_ORIGINS=http://localhost:5173
-RATE_LIMIT_PER_MIN=40
-MAX_UPLOAD_MB=5
-MAX_RESUME_CHARS=20000
-SIM_FLOOR=0.50
-SIM_CEIL=0.85
-```
-
 Initialize the database and seed jobs:
 
 ```bash
