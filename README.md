@@ -6,7 +6,7 @@
 
 > The backend runs on free tiers. If the site hasn't been used for a while, the first request can take up to a minute while the server wakes up.
 
-![RoleSync AI screenshot](docs/screenshot.png)
+![RoleSync AI screenshot](docs/Screenshot.png)
 
 ## Why this exists
 
