@@ -98,6 +98,6 @@ def match(req: MatchRequest):
 app.include_router(api)
 
 
-@app.get("/health")
+@app.api_route("/health", methods=["GET", "HEAD"])
 def health():
     return {"ok": True, "jobs": count_jobs()}
