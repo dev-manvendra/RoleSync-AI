@@ -1,209 +1,149 @@
 # RoleSync AI
 
-RoleSync AI is a resume-to-job matching app that ranks roles by semantic fit, not just keyword overlap. Upload or paste a resume, refine preferences through chat, and get ranked matches with plain-English explanations.
+**An AI-powered semantic job and resume matcher.** Upload or paste a resume, chat to clarify what you want (remote, location, tech stack), and get jobs ranked by *meaning* instead of keywords, each with a plain-English explanation of why it fits.
 
-## What It Does
+**Live demo: https://role-sync-ai-p6em.vercel.app/**
 
-- **Resume parsing**: Extracts a structured profile (skills, experience, locations, work mode, target roles) from PDF, DOCX, TXT, or MD resumes.
-- **Preference-aware chat**: Updates the candidate profile from natural language (e.g. "remote only", "hybrid in Bengaluru", "more FastAPI roles").
-- **Semantic job matching**: Embeds the candidate profile and retrieves similar jobs from PostgreSQL + pgvector.
-- **Explainable ranking**: Scores each role using semantic similarity, skill overlap, and location/work-mode fit, then generates a short "why it fits" explanation.
-- **Demo mode**: The frontend can run standalone with built-in sample data when no backend URL is configured.
+> The backend runs on free tiers. If the site hasn't been used for a while, the first request can take up to a minute while the server wakes up.
 
-## How It Works
+![RoleSync AI screenshot](docs/screenshot.png)
 
-1. The client sends resume text/file to `POST /api/resume/parse`.
-2. The backend extracts resume text (`pypdf` / `python-docx`) and uses an LLM (structured tool output) to build a `Profile`.
-3. `POST /api/chat` updates the profile from conversation history while preserving known facts.
-4. `POST /api/match` embeds the profile, retrieves nearest jobs via pgvector cosine distance, computes a final score, and returns ranked matches.
-5. The UI displays matched/missing skills, a score ring, and an explanation for each job.
+## Why this exists
 
-### Scoring
+A keyword search for `react` misses a "frontend engineer who builds UIs with TypeScript" and happily returns jobs that merely mention React once. RoleSync AI compares what a candidate *is* with what a job *needs* using vector embeddings, then asks an LLM to explain each match using only facts from the resume and the posting.
 
-Final score is a weighted blend:
+## Features
 
-- `45%` semantic similarity (embedding distance mapped to a configurable range)
-- `30%` skill overlap (with basic skill normalization/aliases)
-- `25%` preference fit (`60%` work mode + `40%` location)
+- **Resume upload or paste:** PDF, DOCX, TXT and MD files, or plain text.
+- **Structured extraction:** an LLM tool call turns the resume into JSON (skills, years of experience, locations, work mode, target roles).
+- **Conversational preferences:** tell the chat "I'd rather work from home" and the profile and rankings update.
+- **Semantic ranking:** pgvector cosine search, re-ranked with skill overlap and preference fit.
+- **Explainable matches:** every job shows a 0-100 score, matched skills, skill gaps and a short written reason.
+- **Responsive UI:** works on desktop and mobile.
+- **Privacy by design:** resumes are never stored. The profile lives in the browser.
 
-## Tech Stack
+## How it works
 
-**Frontend (`client/`)**
-- React 18 + Vite
-- Tailwind CSS
-- Lucide icons
-
-**Backend (`server/`)**
-- FastAPI + Uvicorn
-- Pydantic / pydantic-settings
-- OpenAI-compatible client (for chat + embeddings)
-- PostgreSQL + pgvector (`psycopg`, `pgvector`)
-- `pypdf` and `python-docx` for resume extraction
-
-## Project Structure
-
-```text
-.
-├── client/                 # React frontend (Vite)
-│   ├── src/
-│   │   ├── components/     # UI panels/cards
-│   │   ├── lib/api.js      # Backend client (auto demo mode when no API URL)
-│   │   ├── lib/mock.js     # Local demo data + mock matching logic
-│   │   └── App.jsx
-│   └── package.json
-├── server/                 # FastAPI backend
-│   ├── app/
-│   │   ├── main.py         # API routes, CORS, rate limiting, error handling
-│   │   ├── ai.py           # LLM prompts/structured outputs (extract, chat, explain)
-│   │   ├── matching.py     # Retrieval + ranking + explanation caching
-│   │   ├── scoring.py      # Pure scoring helpers
-│   │   ├── llm.py          # OpenAI-compatible chat/embedding calls
-│   │   ├── resume.py       # PDF/DOCX/TXT/MD text extraction
-│   │   ├── db.py           # pgvector pool + job search query
-│   │   ├── schemas.py      # API and LLM schemas
-│   │   └── config.py       # Environment settings
-│   ├── scripts/
-│   │   ├── init_db.py      # Creates jobs table + vector index
-│   │   ├── check_llm.py    # Verifies model/embedding connectivity
-│   │   └── seed.py         # Generates or imports jobs and embeds them
-│   ├── requirements.txt
-│   └── render.yaml
-└── README.md
+```mermaid
+flowchart LR
+    A[Resume file or text] --> B[FastAPI: extract text]
+    B --> C[LLM tool call: structured profile JSON]
+    C --> D[Embed profile]
+    D --> E[(Supabase Postgres + pgvector)]
+    E --> F[Top 30+ similar jobs]
+    F --> G[Re-rank: semantic + skills + preferences]
+    G --> H[LLM: plain-English explanations]
+    H --> I[React UI: ranked job cards]
+    J[Chat messages] --> K[LLM updates profile] --> D
 ```
 
-## Quick Start (Frontend Only, Demo Mode)
+**Scoring:** `score = 45% semantic similarity + 30% skill overlap + 25% work-mode and location fit`. The weights and the similarity calibration live in `server/app/scoring.py` and `server/app/config.py`.
 
-The UI works without the backend.
+**Cost control:** profile embeddings and explanations are cached, so changing the work-mode toggle re-ranks instantly without new AI calls. If the explanation call fails, the API falls back to template text instead of returning an error. Requests are rate-limited per IP to protect the free API quota.
 
-```bash
-cd client
-npm install
-npm run dev
+## Tech stack
+
+| Layer | Technology |
+|---|---|
+| Frontend | React 18, Vite, Tailwind CSS |
+| Backend | Python, FastAPI, Uvicorn |
+| Database | PostgreSQL with pgvector (Supabase) |
+| AI | Google Gemini via the OpenAI-compatible API: embeddings plus tool-calling for structured output |
+| Hosting | Vercel (frontend), Render (backend) |
+
+The LLM layer uses the OpenAI SDK against configurable base URLs, so switching to OpenAI or another compatible provider is an environment-variable change, not a code change.
+
+## Project structure
+
 ```
-
-Open the local Vite URL shown in the terminal. Demo mode uses sample jobs and local mock parsing/matching.
-
-## Full Local Setup (Frontend + Backend)
-
-### Prerequisites
-
-- Node.js 18+
-- Python 3.12+ (recommended)
-- PostgreSQL with `pgvector` available
-- An OpenAI-compatible API key for chat + embeddings (Gemini OpenAI-compatible endpoint works with the default config)
-
-### 1. Backend setup
-
-```bash
-cd server
-python -m venv .venv
-# Windows (PowerShell)
-.venv\Scripts\Activate.ps1
-# macOS/Linux
-# source .venv/bin/activate
-
-pip install -r requirements.txt
-```
-
-Initialize the database and seed jobs:
-
-```bash
-python -m scripts.init_db
-python -m scripts.check_llm
-python -m scripts.seed --count 120
-```
-
-Notes:
-- `seed.py` caches generated jobs to `server/generated_jobs.json` before embedding, so progress is not lost on failures.
-- Use `--file your_jobs.json` to import your own job dataset (JSON list matching the job schema).
-- Use `--regen` to ignore the cache and regenerate jobs.
-
-Run the API:
-
-```bash
-uvicorn app.main:app --reload
-```
-
-API will be available at `http://localhost:8000` (health check: `GET /health`).
-
-### 2. Frontend setup
-
-```bash
-cd client
-npm install
-```
-
-Create `client/.env`:
-
-```env
-VITE_API_URL=http://localhost:8000
-```
-
-Start the frontend:
-
-```bash
-npm run dev
+RoleSync-AI/
+├── client/                 # React + Tailwind frontend
+│   └── src/
+│       ├── components/     # Chat, resume panel, job cards, score ring
+│       └── lib/api.js      # API client
+└── server/                 # FastAPI backend
+    ├── app/
+    │   ├── main.py         # routes, CORS, rate limiting
+    │   ├── ai.py           # prompts: extraction, chat, explanations
+    │   ├── llm.py          # embeddings + structured output (tool calling with JSON fallback)
+    │   ├── matching.py     # vector search, re-ranking, caching
+    │   ├── scoring.py      # pure scoring functions
+    │   ├── db.py           # connection pool + pgvector search
+    │   └── resume.py       # PDF / DOCX / text extraction
+    └── scripts/
+        ├── init_db.py      # creates the vector extension and jobs table
+        ├── seed.py         # LLM-generated sample jobs, embedded and inserted
+        └── check_llm.py    # tests your AI connection
 ```
 
 ## API
 
-Base URL: `http://localhost:8000`
+| Endpoint | Purpose |
+|---|---|
+| `POST /api/resume/parse` | Multipart file or JSON `{text}`. Returns the structured profile and a greeting. |
+| `POST /api/chat` | `{profile, messages}`. Returns a reply and the updated profile. |
+| `POST /api/match` | `{profile, limit}`. Returns ranked jobs with scores and explanations. |
+| `GET /health` | Health check; returns the number of jobs in the database. |
 
-| Method | Endpoint | Description |
-|---|---|---|
-| `GET` | `/health` | Health check + job count |
-| `POST` | `/api/resume/parse` | Parse resume from multipart `file` or JSON `{ "text": "..." }` |
-| `POST` | `/api/chat` | Update profile/preferences from chat messages |
-| `POST` | `/api/match` | Return ranked job matches for a profile |
+Interactive docs are served at `/docs` on the backend.
 
-### Request/Response Shapes (frontend contract)
+## Run it locally
 
-```ts
-Profile = {
-  name: string
-  headline: string
-  skills: string[]
-  years: number | null
-  locations: string[]
-  workMode: "remote" | "hybrid" | "onsite" | "any"
-}
+You need Python 3.12+, Node 18+, a Supabase (or any Postgres with pgvector) database, and a Gemini API key from [Google AI Studio](https://aistudio.google.com/apikey).
 
-Job = {
-  id: string
-  title: string
-  company: string
-  location: string
-  mode: "remote" | "hybrid" | "onsite"
-  salary?: string
-  apply_url: string
-  score: number            // 0-100
-  matched_skills: string[]
-  missing_skills: string[]
-  explanation: string
-}
+### Backend
+
+```bash
+cd server
+python -m venv .venv
+.venv\Scripts\activate            # macOS/Linux: source .venv/bin/activate
+pip install -r requirements.txt
+cp .env.example .env              # then fill in the values below
+python -m scripts.check_llm       # confirms your AI key and models work
+python -m scripts.init_db         # creates the table
+python -m scripts.seed --count 120
+uvicorn app.main:app --reload
 ```
+
+The API runs at http://localhost:8000.
+
+### Frontend
+
+```bash
+cd client
+npm install
+echo VITE_API_URL=http://localhost:8000 > .env
+npm run dev
+```
+
+### Backend environment variables
+
+| Variable | Description |
+|---|---|
+| `DATABASE_URL` | Postgres connection string (Supabase Session pooler recommended) |
+| `LLM_API_KEY` | Gemini API key |
+| `LLM_MODEL` | Chat model, e.g. `gemini-3.5-flash-lite` |
+| `EMBED_MODEL` / `EMBED_DIM` | Embedding model and vector size (`gemini-embedding-001`, `768`) |
+| `ALLOWED_ORIGINS` | Comma-separated frontend URLs allowed by CORS |
+
+If you change the embedding model or dimension, drop the `jobs` table, then rerun `init_db` and `seed`.
 
 ## Deployment
 
-### Frontend (Vercel)
-- Import the repo in Vercel
-- Framework preset: **Vite**
-- Root directory: `client`
-- Set `VITE_API_URL` to your deployed backend URL
+- **Database:** Supabase project with the `vector` extension, Row Level Security enabled on `jobs`.
+- **Backend:** Render web service, root directory `server`, start command `uvicorn app.main:app --host 0.0.0.0 --port $PORT`, with the environment variables above.
+- **Frontend:** Vercel project, root directory `client`, pointing at the Render URL.
+- **Keep-alive:** an UptimeRobot monitor pings `/health` every 5 minutes so the free Render instance doesn't sleep.
 
-### Backend (Render)
-- `server/render.yaml` is included
-- Set environment variables in Render (`DATABASE_URL`, `LLM_API_KEY`, `ALLOWED_ORIGINS`, etc.)
-- Start command uses: `uvicorn app.main:app --host 0.0.0.0 --port $PORT`
+## Known limitations
 
-## Notes & Limitations
+- The job catalog is 120 LLM-generated sample postings, not live listings. The app is designed so a real jobs feed could replace the seed script.
+- Free-tier AI quotas are shared by all visitors, so heavy use can temporarily hit rate limits.
+- Scanned (image-only) PDFs can't be read. Paste the text instead.
 
-- Rate limiting is in-memory (per process) and intended for demo protection, not distributed production enforcement.
-- Match explanations are cached in memory for repeated profile/job combinations.
-- Demo mode parsing in the frontend supports pasted text and `.txt/.md` files; the backend supports PDF/DOCX/TXT/MD.
-- If embedding/ranking quality feels off, tune `SIM_FLOOR` and `SIM_CEIL` for your embedding model and dataset.
-- CORS origins are controlled by `ALLOWED_ORIGINS` (comma-separated).
+## What I'd build next
 
-## License
-
-No license file is currently included in this repository.
+- Real job ingestion from a public jobs API
+- Hybrid search (BM25 plus vectors) and a reranking model
+- Saved searches and shortlist with accounts
+- Evaluation set to measure ranking quality (precision@k)
